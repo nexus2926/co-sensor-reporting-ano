@@ -1,0 +1,32 @@
+file,rows,exact,changed_numeric_cells,maximum_numeric_difference,changed_categories,missingness_changes
+data/hourly_assembled.csv,197665,True,0,0,0,0
+data/predictions_held_out_city_antwerp.csv,227697,False,2,1e-10,0,0
+data/predictions_held_out_city_oslo.csv,136885,True,0,0,0,0
+data/predictions_held_out_city_zagreb.csv,102716,True,0,0,0,0
+data/predictions_temporal_antwerp.csv,227697,True,0,0,0,0
+data/predictions_temporal_oslo.csv,136885,False,55,0.0013278,0,0
+data/predictions_temporal_zagreb.csv,102716,True,0,0,0,0
+tables/01_device_inventory.csv,85,True,0,0,0,0
+tables/02_parser_diagnostics.csv,84,True,0,0,0,0
+tables/03_hourly_coverage.csv,6,True,0,0,0,0
+tables/04_split_audit.csv,6,True,0,0,0,0
+tables/05_observed_gap_episodes.csv,746,True,0,0,0,0
+tables/06_policy_metrics.csv,900,False,42,8.69e-07,0,0
+coverage max absolute difference: 0
+mae_ppm max absolute difference: 8.69e-07
+rmse_ppm max absolute difference: 6.72e-07
+excess_risk max absolute difference: 0
+excess_per_eligible max absolute difference: 0
+high_coverage max absolute difference: 0
+tables/07_matched_fault_error.csv,144,False,3,4.92e-07,0,0
+tables/08_paired_gating_uncertainty.csv,180,False,2,3.005e-06,0,0
+tables/09_validation_thresholds.csv,54,True,0,0,0,0
+tables/10_policy_risk_coverage.csv,540,True,0,0,0,0
+tables/11_reporting_actions.csv,133,True,0,0,0,0
+tables/12_fault_exposure.csv,288,True,0,0,0,0
+tables/13_repeat_level_metrics.csv,864,False,3,3.184e-06,0,0
+tables/14_grouped_shap_stability.csv,36,True,0,0,0,0
+tables/15_training_fault_sensitivity.csv,48,False,18,7.831e-05,0,0
+tables/16_estimates_with_missing_labels.csv,138,True,0,0,0,0
+tables/17_observed_calibration_site_hours.csv,8232,False,1,0.00053016,0,0
+tables/18_post_fault_recovery.csv,2592,False,12,3.258e-06,0,0

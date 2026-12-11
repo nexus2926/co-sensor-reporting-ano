@@ -1,0 +1,7 @@
+city,campaign,devices,device_hours,distinct_site_hours,reference_device_hours,primary_device_hours,auxiliary_device_hours,fully_observed_device_hours,other_file_reference_device_hours,paired_device_hours,paired_distinct_site_hours
+Antwerp,first,34,61878,2012,50491,61567,61565,59343,102,50254,1529
+Antwerp,second,34,41903,1380,40428,41341,41339,39732,439,39882,1331
+Oslo,first,30,28075,1702,28036,24604,25030,23583,3224,24566,1682
+Oslo,second,33,24057,1914,22502,22973,23078,21720,1122,21460,1848
+Zagreb,first,16,22600,3022,20627,22456,22456,21696,490,20491,1872
+Zagreb,second,17,19152,1361,15180,17932,17932,17702,885,14234,937

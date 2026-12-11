@@ -1,0 +1,37 @@
+city,comparison,repeat,input_group,background_site_hours,matched_site_hours,baseline_mean_abs_ppm,comparison_mean_abs_ppm,mean_abs_attribution_change_ppm,dominant_group_changed_fraction
+Antwerp,drift_same_model,0,CO channel,8,128,0.038474609,0.040558176,0.013511587,0.171875
+Antwerp,drift_same_model,0,Other gas channels,8,128,0.0098896028,0.0096225404,0.0014693169,0.171875
+Antwerp,drift_same_model,0,Meteorology,8,128,0.0084004171,0.0082101709,0.0013724406,0.171875
+Antwerp,clean_block_refit,0,CO channel,8,128,0.038474609,0.037799526,0.0036859004,0.1015625
+Antwerp,clean_block_refit,0,Other gas channels,8,128,0.0098896028,0.011116,0.0033793194,0.1015625
+Antwerp,clean_block_refit,0,Meteorology,8,128,0.0084004171,0.010362684,0.0064621233,0.1015625
+Antwerp,clean_block_refit,1,CO channel,8,128,0.038474609,0.03670648,0.0042957341,0.0859375
+Antwerp,clean_block_refit,1,Other gas channels,8,128,0.0098896028,0.010228968,0.0051323559,0.0859375
+Antwerp,clean_block_refit,1,Meteorology,8,128,0.0084004171,0.0053222513,0.0076689703,0.0859375
+Antwerp,clean_block_refit,2,CO channel,8,128,0.038474609,0.035729209,0.0055294545,0.078125
+Antwerp,clean_block_refit,2,Other gas channels,8,128,0.0098896028,0.010474219,0.0033546501,0.078125
+Antwerp,clean_block_refit,2,Meteorology,8,128,0.0084004171,0.01616298,0.011022766,0.078125
+Oslo,drift_same_model,0,CO channel,8,128,0.038656508,0.039986726,0.012408118,0.1328125
+Oslo,drift_same_model,0,Other gas channels,8,128,0.017287435,0.016809174,0.001984201,0.1328125
+Oslo,drift_same_model,0,Meteorology,8,128,0.036030989,0.035954082,0.001701241,0.1328125
+Oslo,clean_block_refit,0,CO channel,8,128,0.038656508,0.038553579,0.0057944688,0.171875
+Oslo,clean_block_refit,0,Other gas channels,8,128,0.017287435,0.013950448,0.0056127409,0.171875
+Oslo,clean_block_refit,0,Meteorology,8,128,0.036030989,0.037394973,0.0076913687,0.171875
+Oslo,clean_block_refit,1,CO channel,8,128,0.038656508,0.039958083,0.0047915057,0.140625
+Oslo,clean_block_refit,1,Other gas channels,8,128,0.017287435,0.013712144,0.0081128948,0.140625
+Oslo,clean_block_refit,1,Meteorology,8,128,0.036030989,0.048571584,0.012854528,0.140625
+Oslo,clean_block_refit,2,CO channel,8,128,0.038656508,0.041890616,0.0055664389,0.1015625
+Oslo,clean_block_refit,2,Other gas channels,8,128,0.017287435,0.01255939,0.0078137488,0.1015625
+Oslo,clean_block_refit,2,Meteorology,8,128,0.036030989,0.04277987,0.0072858083,0.1015625
+Zagreb,drift_same_model,0,CO channel,8,128,0.036832054,0.035353807,0.005940575,0.0859375
+Zagreb,drift_same_model,0,Other gas channels,8,128,0.023897124,0.023455625,0.0017725355,0.0859375
+Zagreb,drift_same_model,0,Meteorology,8,128,0.0079451536,0.0077779464,0.0010425689,0.0859375
+Zagreb,clean_block_refit,0,CO channel,8,128,0.036832054,0.029653279,0.0096627382,0.1875
+Zagreb,clean_block_refit,0,Other gas channels,8,128,0.023897124,0.019414999,0.0076992631,0.1875
+Zagreb,clean_block_refit,0,Meteorology,8,128,0.0079451536,0.0050231645,0.0043470117,0.1875
+Zagreb,clean_block_refit,1,CO channel,8,128,0.036832054,0.038647638,0.0044897424,0.15625
+Zagreb,clean_block_refit,1,Other gas channels,8,128,0.023897124,0.0221968,0.0080995547,0.15625
+Zagreb,clean_block_refit,1,Meteorology,8,128,0.0079451536,0.0081394835,0.0019910291,0.15625
+Zagreb,clean_block_refit,2,CO channel,8,128,0.036832054,0.040517828,0.0053055148,0.0703125
+Zagreb,clean_block_refit,2,Other gas channels,8,128,0.023897124,0.022364868,0.0056173836,0.0703125
+Zagreb,clean_block_refit,2,Meteorology,8,128,0.0079451536,0.0074862112,0.0048939051,0.0703125

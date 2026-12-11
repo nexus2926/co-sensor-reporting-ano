@@ -1,0 +1,747 @@
+city,device,campaign,type,start_utc,duration_hours,reference_labeled_device_hours
+Antwerp,402723,first,CO unavailable,2020-04-03 09:00:00+00:00,3,3
+Antwerp,402723,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,402B00,first,CO unavailable,2020-04-02 12:00:00+00:00,3,3
+Antwerp,402B00,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4043A7,first,CO unavailable,2020-04-02 11:00:00+00:00,4,4
+Antwerp,4043A7,first,CO unavailable,2020-05-20 09:00:00+00:00,5,5
+Antwerp,4043A7,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4043AE,first,CO unavailable,2020-04-02 13:00:00+00:00,3,2
+Antwerp,4043AE,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4043B1,first,CO unavailable,2020-04-02 12:00:00+00:00,4,3
+Antwerp,4043B1,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4043B1,first,CO unavailable,2020-06-16 07:00:00+00:00,5,0
+Antwerp,4047CD,first,CO unavailable,2020-04-02 12:00:00+00:00,4,3
+Antwerp,4047CD,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4047D7,first,CO unavailable,2020-04-03 10:00:00+00:00,4,4
+Antwerp,4047D7,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4047D7,first,CO unavailable,2020-06-05 14:00:00+00:00,4,0
+Antwerp,4047DD,first,CO unavailable,2020-04-02 10:00:00+00:00,3,3
+Antwerp,4047DD,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4047E0,first,CO unavailable,2020-04-02 11:00:00+00:00,4,4
+Antwerp,4047E0,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4047E7,first,CO unavailable,2020-04-02 09:00:00+00:00,4,4
+Antwerp,4047E7,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,40499C,first,CO unavailable,2020-04-03 11:00:00+00:00,4,4
+Antwerp,40499C,first,CO unavailable,2020-04-07 09:00:00+00:00,5,5
+Antwerp,40499C,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,40499F,first,CO unavailable,2020-04-02 09:00:00+00:00,4,4
+Antwerp,40499F,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4049A6,first,CO unavailable,2020-04-03 13:00:00+00:00,4,4
+Antwerp,4049A6,first,CO unavailable,2020-04-07 10:00:00+00:00,5,5
+Antwerp,4049A6,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4049A6,first,CO unavailable,2020-05-28 08:00:00+00:00,6,5
+Antwerp,4049A6,first,CO unavailable,2020-06-09 12:00:00+00:00,4,4
+Antwerp,40623F,first,CO unavailable,2020-04-02 12:00:00+00:00,4,3
+Antwerp,40623F,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,406246,first,CO unavailable,2020-04-02 09:00:00+00:00,4,4
+Antwerp,406246,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,406249,first,CO unavailable,2020-04-02 10:00:00+00:00,4,4
+Antwerp,406249,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,406249,first,CO unavailable,2020-06-03 03:00:00+00:00,4,4
+Antwerp,40641B,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,406424,first,CO unavailable,2020-04-02 11:00:00+00:00,3,3
+Antwerp,406424,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,40642B,first,CO unavailable,2020-04-03 10:00:00+00:00,2,2
+Antwerp,40642B,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065D0,first,CO unavailable,2020-03-26 13:00:00+00:00,4,0
+Antwerp,4065D0,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065D3,first,CO unavailable,2020-04-02 13:00:00+00:00,4,3
+Antwerp,4065D3,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065DA,first,CO unavailable,2020-04-02 13:00:00+00:00,4,3
+Antwerp,4065DA,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065DD,first,CO unavailable,2020-04-02 13:00:00+00:00,3,2
+Antwerp,4065DD,first,CO unavailable,2020-04-03 12:00:00+00:00,5,5
+Antwerp,4065DD,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065DD,first,CO unavailable,2020-05-26 16:00:00+00:00,5,5
+Antwerp,4065E0,first,CO unavailable,2020-03-26 11:00:00+00:00,4,0
+Antwerp,4065E0,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065E3,first,CO unavailable,2020-03-26 10:00:00+00:00,4,0
+Antwerp,4065E3,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065EA,first,CO unavailable,2020-04-03 10:00:00+00:00,3,3
+Antwerp,4065EA,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4067B0,first,CO unavailable,2020-04-03 08:00:00+00:00,4,4
+Antwerp,4067B0,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4067B3,first,CO unavailable,2020-04-02 12:00:00+00:00,4,3
+Antwerp,4067B3,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4067BA,first,CO unavailable,2020-04-03 09:00:00+00:00,4,4
+Antwerp,4067BA,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4067BD,first,CO unavailable,2020-04-02 10:00:00+00:00,4,4
+Antwerp,4067BD,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,408165,first,CO unavailable,2020-04-02 13:00:00+00:00,4,3
+Antwerp,408165,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,408168,first,CO unavailable,2020-04-02 14:00:00+00:00,4,3
+Antwerp,408168,first,CO unavailable,2020-04-03 07:00:00+00:00,102,99
+Antwerp,408168,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,408175,first,CO unavailable,2020-04-03 09:00:00+00:00,4,4
+Antwerp,408175,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,408178,first,CO unavailable,2020-04-02 09:00:00+00:00,3,3
+Antwerp,408178,first,CO unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,408178,first,CO unavailable,2020-06-06 05:00:00+00:00,5,0
+Antwerp,402723,second,CO unavailable,2021-02-17 12:00:00+00:00,4,4
+Antwerp,402B00,second,CO unavailable,2021-02-26 11:00:00+00:00,4,4
+Antwerp,4043A7,second,CO unavailable,2021-02-17 13:00:00+00:00,4,4
+Antwerp,4043AE,second,CO unavailable,2021-02-17 12:00:00+00:00,4,4
+Antwerp,4047CD,second,CO unavailable,2021-02-18 11:00:00+00:00,4,4
+Antwerp,4047D7,second,CO unavailable,2021-02-17 13:00:00+00:00,4,4
+Antwerp,4047DD,second,CO unavailable,2021-02-18 12:00:00+00:00,4,4
+Antwerp,4047E7,second,CO unavailable,2021-02-26 08:00:00+00:00,4,4
+Antwerp,40499F,second,CO unavailable,2021-02-17 13:00:00+00:00,3,3
+Antwerp,4049A6,second,CO unavailable,2021-02-17 13:00:00+00:00,4,4
+Antwerp,40641B,second,CO unavailable,2021-02-25 11:00:00+00:00,4,4
+Antwerp,40642B,second,CO unavailable,2021-02-17 12:00:00+00:00,2,2
+Antwerp,4065D3,second,CO unavailable,2021-02-26 12:00:00+00:00,4,4
+Antwerp,4065DA,second,CO unavailable,2021-02-18 12:00:00+00:00,3,3
+Antwerp,4065DA,second,CO unavailable,2021-03-09 16:00:00+00:00,5,5
+Antwerp,4065DA,second,CO unavailable,2021-03-10 14:00:00+00:00,28,27
+Antwerp,4065DD,second,CO unavailable,2021-02-24 13:00:00+00:00,3,3
+Antwerp,4065E3,second,CO unavailable,2021-02-24 13:00:00+00:00,4,4
+Antwerp,4065EA,second,CO unavailable,2021-02-17 12:00:00+00:00,4,4
+Antwerp,4067B0,second,CO unavailable,2021-02-26 12:00:00+00:00,3,3
+Antwerp,4067B3,second,CO unavailable,2021-02-17 12:00:00+00:00,4,4
+Antwerp,4067BD,second,CO unavailable,2021-02-17 11:00:00+00:00,4,4
+Antwerp,408165,second,CO unavailable,2021-02-18 11:00:00+00:00,4,4
+Antwerp,408165,second,CO unavailable,2021-02-19 09:00:00+00:00,128,126
+Antwerp,408165,second,CO unavailable,2021-02-25 10:00:00+00:00,297,284
+Antwerp,408165,second,CO unavailable,2021-04-13 10:00:00+00:00,5,5
+Antwerp,408168,second,CO unavailable,2021-02-26 11:00:00+00:00,4,4
+Antwerp,408175,second,CO unavailable,2021-02-25 11:00:00+00:00,4,4
+Antwerp,408178,second,CO unavailable,2021-02-24 13:00:00+00:00,4,4
+Antwerp,408178,second,CO unavailable,2021-02-25 17:00:00+00:00,5,5
+Antwerp,408178,second,CO unavailable,2021-02-26 08:00:00+00:00,4,4
+Oslo,40642E,first,CO unavailable,2020-09-01 06:00:00+00:00,1,1
+Oslo,40642E,first,CO unavailable,2020-09-09 06:00:00+00:00,1,1
+Oslo,40642E,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,40642E,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,40642E,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,40642E,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,40642E,first,CO unavailable,2020-10-28 09:00:00+00:00,1,0
+Oslo,40816F,first,CO unavailable,2020-09-01 06:00:00+00:00,1,1
+Oslo,40816F,first,CO unavailable,2020-09-09 06:00:00+00:00,1,1
+Oslo,40816F,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,40816F,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,40816F,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,40816F,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,40817F,first,CO unavailable,2020-09-11 10:00:00+00:00,3,3
+Oslo,40817F,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,40817F,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,40817F,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,40817F,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,425FB3,first,CO unavailable,2020-09-11 09:00:00+00:00,4,4
+Oslo,425FB3,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,425FB3,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,425FB3,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,425FB3,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,425FB4,first,CO unavailable,2020-09-28 12:00:00+00:00,4,4
+Oslo,425FB4,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,425FB4,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,426178,first,CO unavailable,2020-09-11 10:00:00+00:00,3,3
+Oslo,426178,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,426178,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,426178,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,426178,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,426179,first,CO unavailable,2020-08-26 12:00:00+00:00,4,4
+Oslo,426179,first,CO unavailable,2020-09-01 06:00:00+00:00,1,1
+Oslo,426179,first,CO unavailable,2020-09-09 06:00:00+00:00,1,1
+Oslo,426179,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,426179,first,CO unavailable,2020-09-18 10:00:00+00:00,6,6
+Oslo,647D5A,first,CO unavailable,2020-09-10 12:00:00+00:00,4,4
+Oslo,647D5A,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,647D5A,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,647D5A,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,647D5A,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,648B91,first,CO unavailable,2020-09-09 13:00:00+00:00,4,4
+Oslo,648B91,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,648B91,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,648B91,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,648B91,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,649312,first,CO unavailable,2020-08-19 11:00:00+00:00,3,3
+Oslo,649312,first,CO unavailable,2020-08-26 07:00:00+00:00,55,55
+Oslo,649312,first,CO unavailable,2020-09-01 06:00:00+00:00,1,1
+Oslo,649312,first,CO unavailable,2020-09-09 06:00:00+00:00,1,1
+Oslo,649312,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,649312,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,649312,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,649312,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,649526,first,CO unavailable,2020-08-28 10:00:00+00:00,4,4
+Oslo,649526,first,CO unavailable,2020-08-29 08:00:00+00:00,273,273
+Oslo,649526,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,649526,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,649526,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,649526,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,64A291,first,CO unavailable,2020-09-11 10:00:00+00:00,3,3
+Oslo,64A291,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,64A291,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,64A291,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,64A291,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,64A292,first,CO unavailable,2020-09-20 09:00:00+00:00,269,269
+Oslo,64A292,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,64B082,first,CO unavailable,2020-08-26 12:00:00+00:00,863,863
+Oslo,64CB6D,first,CO unavailable,2020-09-11 09:00:00+00:00,4,4
+Oslo,64CB6D,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,64CB6D,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,64CB6D,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,64CB6D,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,64CB70,first,CO unavailable,2020-08-26 07:00:00+00:00,9,9
+Oslo,64CB70,first,CO unavailable,2020-08-26 20:00:00+00:00,502,502
+Oslo,64CB70,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,64CB70,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,64CB70,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,64CB78,first,CO unavailable,2020-09-11 10:00:00+00:00,3,3
+Oslo,64CB78,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,64CB78,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,64CB78,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,64CB78,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,64E9C5,first,CO unavailable,2020-09-11 10:00:00+00:00,4,4
+Oslo,64E9C5,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,64E9C5,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,64E9C5,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,64E9C5,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,64FD0A,first,CO unavailable,2020-08-26 12:00:00+00:00,4,4
+Oslo,64FD0A,first,CO unavailable,2020-08-28 09:00:00+00:00,341,341
+Oslo,64FD0A,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,64FD0A,first,CO unavailable,2020-09-19 07:00:00+00:00,297,297
+Oslo,64FD0A,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,64FD11,first,CO unavailable,2020-09-11 10:00:00+00:00,4,4
+Oslo,64FD11,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,65063E,first,CO unavailable,2020-09-11 10:00:00+00:00,4,4
+Oslo,65063E,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,65063E,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,65063E,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,65063E,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,65063E,first,CO unavailable,2020-10-14 09:00:00+00:00,1,1
+Oslo,6517DD,first,CO unavailable,2020-08-21 12:00:00+00:00,4,4
+Oslo,6517DD,first,CO unavailable,2020-08-26 06:00:00+00:00,10,10
+Oslo,6517DD,first,CO unavailable,2020-09-01 06:00:00+00:00,1,1
+Oslo,6517DD,first,CO unavailable,2020-09-09 06:00:00+00:00,1,1
+Oslo,6517DD,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,6517DD,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,6517DD,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,6517DD,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,651EF5,first,CO unavailable,2020-08-28 10:00:00+00:00,4,4
+Oslo,651EF5,first,CO unavailable,2020-09-01 06:00:00+00:00,1,1
+Oslo,651EF5,first,CO unavailable,2020-09-09 06:00:00+00:00,1,1
+Oslo,651EF5,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,651EF5,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,651EF5,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,651EF5,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,651EFC,first,CO unavailable,2020-08-26 12:00:00+00:00,4,4
+Oslo,651EFC,first,CO unavailable,2020-09-01 06:00:00+00:00,1,1
+Oslo,651EFC,first,CO unavailable,2020-09-09 06:00:00+00:00,1,1
+Oslo,651EFC,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,651EFC,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,651EFC,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,651EFC,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,652A32,first,CO unavailable,2020-09-09 13:00:00+00:00,4,4
+Oslo,652A32,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,652A32,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,652A32,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,652A32,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,652D3A,first,CO unavailable,2020-08-28 09:00:00+00:00,4,4
+Oslo,652D3A,first,CO unavailable,2020-09-01 06:00:00+00:00,1,1
+Oslo,652D3A,first,CO unavailable,2020-09-09 06:00:00+00:00,1,1
+Oslo,652D3A,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,652D3A,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,652D3A,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,652D3A,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,652FA4,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,652FA4,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,652FA4,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,652FA4,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,652FAF,first,CO unavailable,2020-09-11 10:00:00+00:00,4,4
+Oslo,652FAF,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,652FAF,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,652FAF,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,652FAF,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,653257,first,CO unavailable,2020-09-09 14:00:00+00:00,3,3
+Oslo,653257,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,653257,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,653257,first,CO unavailable,2020-10-01 12:00:00+00:00,2,2
+Oslo,653257,first,CO unavailable,2020-10-08 05:00:00+00:00,2,2
+Oslo,65326C,first,CO unavailable,2020-08-18 12:00:00+00:00,4,4
+Oslo,65326C,first,CO unavailable,2020-08-26 12:00:00+00:00,342,342
+Oslo,65326C,first,CO unavailable,2020-09-16 06:00:00+00:00,1,1
+Oslo,65326C,first,CO unavailable,2020-09-23 06:00:00+00:00,2,2
+Oslo,65326C,first,CO unavailable,2020-09-26 15:00:00+00:00,222,222
+Oslo,40458D,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,40458D,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,40642E,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,40642E,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,4065ED,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,4065ED,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,40816F,second,CO unavailable,2021-03-12 11:00:00+00:00,4,4
+Oslo,40816F,second,CO unavailable,2021-03-13 13:00:00+00:00,97,97
+Oslo,40816F,second,CO unavailable,2021-03-18 12:00:00+00:00,5,5
+Oslo,40816F,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,40817F,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,40817F,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,425FB3,second,CO unavailable,2021-03-08 14:00:00+00:00,4,4
+Oslo,425FB3,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,425FB3,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,425FB4,second,CO unavailable,2021-03-10 15:00:00+00:00,3,3
+Oslo,425FB4,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,425FB4,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,426178,second,CO unavailable,2021-03-10 15:00:00+00:00,4,4
+Oslo,426178,second,CO unavailable,2021-03-14 05:00:00+00:00,4,4
+Oslo,426178,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,426178,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,426179,second,CO unavailable,2021-03-10 15:00:00+00:00,3,3
+Oslo,426179,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,426179,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,647D5A,second,CO unavailable,2021-03-10 14:00:00+00:00,4,4
+Oslo,647D5A,second,CO unavailable,2021-03-13 09:00:00+00:00,128,128
+Oslo,647D5A,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,648B91,second,CO unavailable,2021-03-10 14:00:00+00:00,4,4
+Oslo,648B91,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,648B91,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,649312,second,CO unavailable,2021-03-08 15:00:00+00:00,4,4
+Oslo,649312,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,649312,second,CO unavailable,2021-03-22 21:00:00+00:00,22,22
+Oslo,649526,second,CO unavailable,2021-03-08 14:00:00+00:00,4,4
+Oslo,649526,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,649526,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,64A291,second,CO unavailable,2021-03-10 14:00:00+00:00,4,4
+Oslo,64A291,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,64A291,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,64A292,second,CO unavailable,2021-03-08 15:00:00+00:00,3,3
+Oslo,64A292,second,CO unavailable,2021-03-09 11:00:00+00:00,75,74
+Oslo,64A292,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,64A292,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,64B082,second,CO unavailable,2021-03-08 14:00:00+00:00,4,4
+Oslo,64B082,second,CO unavailable,2021-03-17 10:00:00+00:00,1,1
+Oslo,64B082,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,64CB6D,second,CO unavailable,2021-03-11 06:00:00+00:00,32,32
+Oslo,64CB6D,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,64CB6D,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,64CB70,second,CO unavailable,2021-03-10 14:00:00+00:00,3,3
+Oslo,64CB70,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,64CB70,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,64CB78,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,64CB78,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,64E9C5,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,64E9C5,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,64FD0A,second,CO unavailable,2021-03-10 14:00:00+00:00,48,48
+Oslo,64FD0A,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,64FD0A,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,64FD11,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,64FD11,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,65063E,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,65063E,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,65063E,second,CO unavailable,2021-04-07 16:00:00+00:00,39,0
+Oslo,6517DD,second,CO unavailable,2021-03-12 15:00:00+00:00,4,4
+Oslo,6517DD,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,6517DD,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,651EF5,second,CO unavailable,2021-03-08 15:00:00+00:00,3,3
+Oslo,651EF5,second,CO unavailable,2021-03-13 08:00:00+00:00,102,102
+Oslo,651EF5,second,CO unavailable,2021-03-21 14:00:00+00:00,98,98
+Oslo,651EFC,second,CO unavailable,2021-03-09 11:00:00+00:00,30,29
+Oslo,651EFC,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,651EFC,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,652A32,second,CO unavailable,2021-01-19 14:00:00+00:00,4,3
+Oslo,652A32,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,652A32,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,652D3A,second,CO unavailable,2021-03-10 15:00:00+00:00,4,4
+Oslo,652D3A,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,652D3A,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,652FA4,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,652FA4,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,652FAF,second,CO unavailable,2021-03-08 17:00:00+00:00,3,3
+Oslo,652FAF,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,652FAF,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Oslo,653257,second,CO unavailable,2021-03-08 15:00:00+00:00,4,4
+Oslo,653257,second,CO unavailable,2021-03-13 07:00:00+00:00,129,129
+Oslo,653257,second,CO unavailable,2021-03-19 02:00:00+00:00,113,113
+Oslo,65325E,second,CO unavailable,2021-03-29 09:00:00+00:00,4,4
+Oslo,65326C,second,CO unavailable,2021-03-10 13:00:00+00:00,4,4
+Oslo,65326C,second,CO unavailable,2021-03-17 09:00:00+00:00,2,2
+Oslo,65326C,second,CO unavailable,2021-03-23 14:00:00+00:00,1,1
+Zagreb,4047D0,first,CO unavailable,2020-05-11 09:00:00+00:00,4,0
+Zagreb,40641E,first,CO unavailable,2020-05-21 13:00:00+00:00,3,3
+Zagreb,40641E,first,CO unavailable,2020-06-05 11:00:00+00:00,5,4
+Zagreb,427906,first,CO unavailable,2020-05-21 12:00:00+00:00,4,4
+Zagreb,427906,first,CO unavailable,2020-07-15 07:00:00+00:00,58,56
+Zagreb,427906,first,CO unavailable,2020-07-27 09:00:00+00:00,5,5
+Zagreb,427907,first,CO unavailable,2020-05-22 09:00:00+00:00,4,4
+Zagreb,428164,first,CO unavailable,2020-05-18 13:00:00+00:00,4,4
+Zagreb,428164,first,CO unavailable,2020-05-21 09:00:00+00:00,4,4
+Zagreb,428164,first,CO unavailable,2020-06-05 11:00:00+00:00,5,4
+Zagreb,42816D,first,CO unavailable,2020-05-21 11:00:00+00:00,4,4
+Zagreb,648157,first,CO unavailable,2020-05-22 13:00:00+00:00,3,3
+Zagreb,648169,first,CO unavailable,2020-05-18 12:00:00+00:00,4,4
+Zagreb,64876B,first,CO unavailable,2020-05-21 09:00:00+00:00,4,4
+Zagreb,64876C,first,CO unavailable,2020-05-22 13:00:00+00:00,3,3
+Zagreb,649738,first,CO unavailable,2020-05-22 10:00:00+00:00,3,3
+Zagreb,649738,first,CO unavailable,2020-07-13 11:00:00+00:00,5,5
+Zagreb,64C225,first,CO unavailable,2020-05-18 13:00:00+00:00,4,4
+Zagreb,64C52B,first,CO unavailable,2020-05-21 13:00:00+00:00,4,4
+Zagreb,64C52B,first,CO unavailable,2020-05-22 08:00:00+00:00,7,7
+Zagreb,652A38,first,CO unavailable,2020-05-21 12:00:00+00:00,4,4
+Zagreb,652FA1,first,CO unavailable,2020-05-21 11:00:00+00:00,3,3
+Zagreb,427906,second,CO unavailable,2021-04-01 21:00:00+00:00,5,5
+Zagreb,42816D,second,CO unavailable,2021-04-13 21:00:00+00:00,4,0
+Zagreb,648157,second,CO unavailable,2021-02-24 13:00:00+00:00,1170,937
+Zagreb,64876B,second,CO unavailable,2021-03-02 14:00:00+00:00,4,0
+Zagreb,64876B,second,CO unavailable,2021-03-04 12:00:00+00:00,4,2
+Zagreb,64C225,second,CO unavailable,2021-03-03 08:00:00+00:00,33,2
+Antwerp,402723,first,All gas channels unavailable,2020-04-03 09:00:00+00:00,3,3
+Antwerp,402723,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,402B00,first,All gas channels unavailable,2020-04-02 12:00:00+00:00,3,3
+Antwerp,402B00,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4043A7,first,All gas channels unavailable,2020-04-02 11:00:00+00:00,4,4
+Antwerp,4043A7,first,All gas channels unavailable,2020-05-20 09:00:00+00:00,5,5
+Antwerp,4043A7,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4043AE,first,All gas channels unavailable,2020-04-02 13:00:00+00:00,3,2
+Antwerp,4043AE,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4043B1,first,All gas channels unavailable,2020-04-02 12:00:00+00:00,4,3
+Antwerp,4043B1,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4043B1,first,All gas channels unavailable,2020-06-16 07:00:00+00:00,5,0
+Antwerp,4047CD,first,All gas channels unavailable,2020-04-02 12:00:00+00:00,4,3
+Antwerp,4047CD,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4047D7,first,All gas channels unavailable,2020-04-03 10:00:00+00:00,4,4
+Antwerp,4047D7,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4047D7,first,All gas channels unavailable,2020-06-05 14:00:00+00:00,4,0
+Antwerp,4047DD,first,All gas channels unavailable,2020-04-02 10:00:00+00:00,3,3
+Antwerp,4047DD,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4047E0,first,All gas channels unavailable,2020-04-02 11:00:00+00:00,4,4
+Antwerp,4047E0,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4047E7,first,All gas channels unavailable,2020-04-02 09:00:00+00:00,4,4
+Antwerp,4047E7,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,40499C,first,All gas channels unavailable,2020-04-03 11:00:00+00:00,4,4
+Antwerp,40499C,first,All gas channels unavailable,2020-04-07 09:00:00+00:00,5,5
+Antwerp,40499C,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,40499F,first,All gas channels unavailable,2020-04-02 09:00:00+00:00,4,4
+Antwerp,40499F,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4049A6,first,All gas channels unavailable,2020-04-03 13:00:00+00:00,4,4
+Antwerp,4049A6,first,All gas channels unavailable,2020-04-07 10:00:00+00:00,5,5
+Antwerp,4049A6,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4049A6,first,All gas channels unavailable,2020-05-28 08:00:00+00:00,6,5
+Antwerp,4049A6,first,All gas channels unavailable,2020-06-09 12:00:00+00:00,4,4
+Antwerp,40623F,first,All gas channels unavailable,2020-04-02 12:00:00+00:00,4,3
+Antwerp,40623F,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,406246,first,All gas channels unavailable,2020-04-02 09:00:00+00:00,4,4
+Antwerp,406246,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,406249,first,All gas channels unavailable,2020-04-02 10:00:00+00:00,4,4
+Antwerp,406249,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,406249,first,All gas channels unavailable,2020-06-03 03:00:00+00:00,4,4
+Antwerp,40641B,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,406424,first,All gas channels unavailable,2020-04-02 11:00:00+00:00,3,3
+Antwerp,406424,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,40642B,first,All gas channels unavailable,2020-04-03 10:00:00+00:00,2,2
+Antwerp,40642B,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065D0,first,All gas channels unavailable,2020-03-26 13:00:00+00:00,4,0
+Antwerp,4065D0,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065D3,first,All gas channels unavailable,2020-04-02 13:00:00+00:00,4,3
+Antwerp,4065D3,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065DA,first,All gas channels unavailable,2020-04-02 13:00:00+00:00,4,3
+Antwerp,4065DA,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065DD,first,All gas channels unavailable,2020-04-02 13:00:00+00:00,3,2
+Antwerp,4065DD,first,All gas channels unavailable,2020-04-03 12:00:00+00:00,5,5
+Antwerp,4065DD,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065DD,first,All gas channels unavailable,2020-05-26 16:00:00+00:00,5,5
+Antwerp,4065E0,first,All gas channels unavailable,2020-03-26 11:00:00+00:00,4,0
+Antwerp,4065E0,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065E3,first,All gas channels unavailable,2020-03-26 10:00:00+00:00,4,0
+Antwerp,4065E3,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4065EA,first,All gas channels unavailable,2020-04-03 10:00:00+00:00,3,3
+Antwerp,4065EA,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4067B0,first,All gas channels unavailable,2020-04-03 08:00:00+00:00,4,4
+Antwerp,4067B0,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4067B3,first,All gas channels unavailable,2020-04-02 12:00:00+00:00,4,3
+Antwerp,4067B3,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4067BA,first,All gas channels unavailable,2020-04-03 09:00:00+00:00,4,4
+Antwerp,4067BA,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,4067BD,first,All gas channels unavailable,2020-04-02 10:00:00+00:00,4,4
+Antwerp,4067BD,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,408165,first,All gas channels unavailable,2020-04-02 13:00:00+00:00,4,3
+Antwerp,408165,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,408168,first,All gas channels unavailable,2020-04-02 14:00:00+00:00,4,3
+Antwerp,408168,first,All gas channels unavailable,2020-04-03 07:00:00+00:00,102,99
+Antwerp,408168,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,408175,first,All gas channels unavailable,2020-04-03 09:00:00+00:00,4,4
+Antwerp,408175,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,408178,first,All gas channels unavailable,2020-04-02 09:00:00+00:00,3,3
+Antwerp,408178,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,1,0
+Antwerp,408178,first,All gas channels unavailable,2020-06-06 05:00:00+00:00,5,0
+Antwerp,402723,second,All gas channels unavailable,2021-02-17 12:00:00+00:00,4,4
+Antwerp,402B00,second,All gas channels unavailable,2021-02-26 11:00:00+00:00,4,4
+Antwerp,4043A7,second,All gas channels unavailable,2021-02-17 13:00:00+00:00,4,4
+Antwerp,4043AE,second,All gas channels unavailable,2021-02-17 12:00:00+00:00,4,4
+Antwerp,4047CD,second,All gas channels unavailable,2021-02-18 11:00:00+00:00,4,4
+Antwerp,4047D7,second,All gas channels unavailable,2021-02-17 13:00:00+00:00,4,4
+Antwerp,4047DD,second,All gas channels unavailable,2021-02-18 12:00:00+00:00,4,4
+Antwerp,4047E7,second,All gas channels unavailable,2021-02-26 08:00:00+00:00,4,4
+Antwerp,40499F,second,All gas channels unavailable,2021-02-17 13:00:00+00:00,3,3
+Antwerp,4049A6,second,All gas channels unavailable,2021-02-17 13:00:00+00:00,4,4
+Antwerp,40641B,second,All gas channels unavailable,2021-02-25 11:00:00+00:00,4,4
+Antwerp,40642B,second,All gas channels unavailable,2021-02-17 12:00:00+00:00,2,2
+Antwerp,4065D3,second,All gas channels unavailable,2021-02-26 12:00:00+00:00,4,4
+Antwerp,4065DA,second,All gas channels unavailable,2021-02-18 12:00:00+00:00,3,3
+Antwerp,4065DA,second,All gas channels unavailable,2021-03-09 16:00:00+00:00,5,5
+Antwerp,4065DA,second,All gas channels unavailable,2021-03-10 14:00:00+00:00,28,27
+Antwerp,4065DD,second,All gas channels unavailable,2021-02-24 13:00:00+00:00,3,3
+Antwerp,4065E3,second,All gas channels unavailable,2021-02-24 13:00:00+00:00,4,4
+Antwerp,4065EA,second,All gas channels unavailable,2021-02-17 12:00:00+00:00,4,4
+Antwerp,4067B0,second,All gas channels unavailable,2021-02-26 12:00:00+00:00,3,3
+Antwerp,4067B3,second,All gas channels unavailable,2021-02-17 12:00:00+00:00,4,4
+Antwerp,4067BD,second,All gas channels unavailable,2021-02-17 11:00:00+00:00,4,4
+Antwerp,408165,second,All gas channels unavailable,2021-02-18 11:00:00+00:00,4,4
+Antwerp,408165,second,All gas channels unavailable,2021-02-19 09:00:00+00:00,128,126
+Antwerp,408165,second,All gas channels unavailable,2021-02-25 10:00:00+00:00,297,284
+Antwerp,408165,second,All gas channels unavailable,2021-04-13 10:00:00+00:00,5,5
+Antwerp,408168,second,All gas channels unavailable,2021-02-26 11:00:00+00:00,4,4
+Antwerp,408175,second,All gas channels unavailable,2021-02-25 11:00:00+00:00,4,4
+Antwerp,408178,second,All gas channels unavailable,2021-02-24 13:00:00+00:00,4,4
+Antwerp,408178,second,All gas channels unavailable,2021-02-25 17:00:00+00:00,5,5
+Antwerp,408178,second,All gas channels unavailable,2021-02-26 08:00:00+00:00,4,4
+Oslo,40642E,first,All gas channels unavailable,2020-10-28 09:00:00+00:00,1,0
+Oslo,40817F,first,All gas channels unavailable,2020-09-11 10:00:00+00:00,3,3
+Oslo,425FB3,first,All gas channels unavailable,2020-09-11 09:00:00+00:00,4,4
+Oslo,425FB4,first,All gas channels unavailable,2020-09-28 12:00:00+00:00,4,4
+Oslo,426178,first,All gas channels unavailable,2020-09-11 10:00:00+00:00,3,3
+Oslo,426179,first,All gas channels unavailable,2020-08-26 12:00:00+00:00,4,4
+Oslo,426179,first,All gas channels unavailable,2020-09-18 10:00:00+00:00,6,6
+Oslo,647D5A,first,All gas channels unavailable,2020-09-10 12:00:00+00:00,4,4
+Oslo,648B91,first,All gas channels unavailable,2020-09-09 13:00:00+00:00,4,4
+Oslo,649312,first,All gas channels unavailable,2020-08-19 11:00:00+00:00,3,3
+Oslo,649312,first,All gas channels unavailable,2020-08-26 07:00:00+00:00,55,55
+Oslo,649526,first,All gas channels unavailable,2020-08-28 10:00:00+00:00,4,4
+Oslo,649526,first,All gas channels unavailable,2020-08-29 08:00:00+00:00,273,273
+Oslo,64A291,first,All gas channels unavailable,2020-09-11 10:00:00+00:00,3,3
+Oslo,64A292,first,All gas channels unavailable,2020-09-20 09:00:00+00:00,268,268
+Oslo,64B082,first,All gas channels unavailable,2020-08-26 12:00:00+00:00,4,4
+Oslo,64B082,first,All gas channels unavailable,2020-08-27 05:00:00+00:00,846,846
+Oslo,64CB6D,first,All gas channels unavailable,2020-09-11 09:00:00+00:00,4,4
+Oslo,64CB70,first,All gas channels unavailable,2020-08-26 07:00:00+00:00,9,9
+Oslo,64CB70,first,All gas channels unavailable,2020-08-26 20:00:00+00:00,502,502
+Oslo,64CB78,first,All gas channels unavailable,2020-09-11 10:00:00+00:00,3,3
+Oslo,64E9C5,first,All gas channels unavailable,2020-09-11 10:00:00+00:00,4,4
+Oslo,64FD0A,first,All gas channels unavailable,2020-08-26 12:00:00+00:00,4,4
+Oslo,64FD0A,first,All gas channels unavailable,2020-08-28 09:00:00+00:00,341,341
+Oslo,64FD0A,first,All gas channels unavailable,2020-09-19 07:00:00+00:00,297,297
+Oslo,64FD11,first,All gas channels unavailable,2020-09-11 10:00:00+00:00,4,4
+Oslo,65063E,first,All gas channels unavailable,2020-09-11 10:00:00+00:00,4,4
+Oslo,65063E,first,All gas channels unavailable,2020-10-14 09:00:00+00:00,1,1
+Oslo,6517DD,first,All gas channels unavailable,2020-08-21 12:00:00+00:00,4,4
+Oslo,6517DD,first,All gas channels unavailable,2020-08-26 06:00:00+00:00,10,10
+Oslo,651EF5,first,All gas channels unavailable,2020-08-28 10:00:00+00:00,4,4
+Oslo,651EFC,first,All gas channels unavailable,2020-08-26 12:00:00+00:00,4,4
+Oslo,652A32,first,All gas channels unavailable,2020-09-09 13:00:00+00:00,4,4
+Oslo,652D3A,first,All gas channels unavailable,2020-08-28 09:00:00+00:00,4,4
+Oslo,652FAF,first,All gas channels unavailable,2020-09-11 10:00:00+00:00,4,4
+Oslo,653257,first,All gas channels unavailable,2020-09-09 14:00:00+00:00,3,3
+Oslo,65326C,first,All gas channels unavailable,2020-08-18 12:00:00+00:00,4,4
+Oslo,65326C,first,All gas channels unavailable,2020-08-26 12:00:00+00:00,342,342
+Oslo,40816F,second,All gas channels unavailable,2021-03-12 11:00:00+00:00,4,4
+Oslo,40816F,second,All gas channels unavailable,2021-03-13 13:00:00+00:00,97,97
+Oslo,40816F,second,All gas channels unavailable,2021-03-18 12:00:00+00:00,5,5
+Oslo,425FB3,second,All gas channels unavailable,2021-03-08 14:00:00+00:00,4,4
+Oslo,425FB4,second,All gas channels unavailable,2021-03-10 15:00:00+00:00,3,3
+Oslo,426178,second,All gas channels unavailable,2021-03-10 15:00:00+00:00,4,4
+Oslo,426178,second,All gas channels unavailable,2021-03-14 05:00:00+00:00,4,4
+Oslo,426179,second,All gas channels unavailable,2021-03-10 15:00:00+00:00,3,3
+Oslo,647D5A,second,All gas channels unavailable,2021-03-10 14:00:00+00:00,4,4
+Oslo,647D5A,second,All gas channels unavailable,2021-03-13 09:00:00+00:00,128,128
+Oslo,648B91,second,All gas channels unavailable,2021-03-10 14:00:00+00:00,4,4
+Oslo,649312,second,All gas channels unavailable,2021-03-08 15:00:00+00:00,4,4
+Oslo,649312,second,All gas channels unavailable,2021-03-22 21:00:00+00:00,22,22
+Oslo,649526,second,All gas channels unavailable,2021-03-08 14:00:00+00:00,4,4
+Oslo,64A291,second,All gas channels unavailable,2021-03-10 14:00:00+00:00,4,4
+Oslo,64A292,second,All gas channels unavailable,2021-03-08 15:00:00+00:00,3,3
+Oslo,64A292,second,All gas channels unavailable,2021-03-09 11:00:00+00:00,75,74
+Oslo,64B082,second,All gas channels unavailable,2021-03-08 14:00:00+00:00,4,4
+Oslo,64CB6D,second,All gas channels unavailable,2021-03-11 06:00:00+00:00,32,32
+Oslo,64CB70,second,All gas channels unavailable,2021-03-10 14:00:00+00:00,3,3
+Oslo,64FD0A,second,All gas channels unavailable,2021-03-10 14:00:00+00:00,48,48
+Oslo,65063E,second,All gas channels unavailable,2021-04-07 16:00:00+00:00,39,0
+Oslo,6517DD,second,All gas channels unavailable,2021-03-12 15:00:00+00:00,4,4
+Oslo,651EF5,second,All gas channels unavailable,2021-03-08 15:00:00+00:00,3,3
+Oslo,651EF5,second,All gas channels unavailable,2021-03-13 08:00:00+00:00,102,102
+Oslo,651EF5,second,All gas channels unavailable,2021-03-21 14:00:00+00:00,77,77
+Oslo,651EFC,second,All gas channels unavailable,2021-03-09 11:00:00+00:00,30,29
+Oslo,652A32,second,All gas channels unavailable,2021-01-19 14:00:00+00:00,4,3
+Oslo,652D3A,second,All gas channels unavailable,2021-03-10 15:00:00+00:00,4,4
+Oslo,652FAF,second,All gas channels unavailable,2021-03-08 17:00:00+00:00,3,3
+Oslo,653257,second,All gas channels unavailable,2021-03-08 15:00:00+00:00,4,4
+Oslo,653257,second,All gas channels unavailable,2021-03-13 07:00:00+00:00,129,129
+Oslo,653257,second,All gas channels unavailable,2021-03-19 02:00:00+00:00,113,113
+Oslo,65325E,second,All gas channels unavailable,2021-03-29 09:00:00+00:00,4,4
+Oslo,65326C,second,All gas channels unavailable,2021-03-10 13:00:00+00:00,4,4
+Zagreb,4047D0,first,All gas channels unavailable,2020-05-11 09:00:00+00:00,4,0
+Zagreb,40641E,first,All gas channels unavailable,2020-05-21 13:00:00+00:00,3,3
+Zagreb,40641E,first,All gas channels unavailable,2020-06-05 11:00:00+00:00,5,4
+Zagreb,427906,first,All gas channels unavailable,2020-05-21 12:00:00+00:00,4,4
+Zagreb,427906,first,All gas channels unavailable,2020-07-15 07:00:00+00:00,58,56
+Zagreb,427906,first,All gas channels unavailable,2020-07-27 09:00:00+00:00,5,5
+Zagreb,427907,first,All gas channels unavailable,2020-05-22 09:00:00+00:00,4,4
+Zagreb,428164,first,All gas channels unavailable,2020-05-18 13:00:00+00:00,4,4
+Zagreb,428164,first,All gas channels unavailable,2020-05-21 09:00:00+00:00,4,4
+Zagreb,428164,first,All gas channels unavailable,2020-06-05 11:00:00+00:00,5,4
+Zagreb,42816D,first,All gas channels unavailable,2020-05-21 11:00:00+00:00,4,4
+Zagreb,648157,first,All gas channels unavailable,2020-05-22 13:00:00+00:00,3,3
+Zagreb,648169,first,All gas channels unavailable,2020-05-18 12:00:00+00:00,4,4
+Zagreb,64876B,first,All gas channels unavailable,2020-05-21 09:00:00+00:00,4,4
+Zagreb,64876C,first,All gas channels unavailable,2020-05-22 13:00:00+00:00,3,3
+Zagreb,649738,first,All gas channels unavailable,2020-05-22 10:00:00+00:00,3,3
+Zagreb,649738,first,All gas channels unavailable,2020-07-13 11:00:00+00:00,5,5
+Zagreb,64C225,first,All gas channels unavailable,2020-05-18 13:00:00+00:00,4,4
+Zagreb,64C52B,first,All gas channels unavailable,2020-05-21 13:00:00+00:00,4,4
+Zagreb,64C52B,first,All gas channels unavailable,2020-05-22 08:00:00+00:00,7,7
+Zagreb,652A38,first,All gas channels unavailable,2020-05-21 12:00:00+00:00,4,4
+Zagreb,652FA1,first,All gas channels unavailable,2020-05-21 11:00:00+00:00,3,3
+Zagreb,427906,second,All gas channels unavailable,2021-04-01 21:00:00+00:00,5,5
+Zagreb,42816D,second,All gas channels unavailable,2021-04-13 21:00:00+00:00,4,0
+Zagreb,648157,second,All gas channels unavailable,2021-02-24 13:00:00+00:00,1170,937
+Zagreb,64876B,second,All gas channels unavailable,2021-03-02 14:00:00+00:00,4,0
+Zagreb,64876B,second,All gas channels unavailable,2021-03-04 12:00:00+00:00,4,2
+Zagreb,64C225,second,All gas channels unavailable,2021-03-03 08:00:00+00:00,33,2
+Antwerp,4043A7,first,All deployable channels unavailable,2020-04-02 11:00:00+00:00,1,1
+Antwerp,4043A7,first,All deployable channels unavailable,2020-05-20 09:00:00+00:00,2,2
+Antwerp,4043B1,first,All deployable channels unavailable,2020-04-02 12:00:00+00:00,1,1
+Antwerp,4043B1,first,All deployable channels unavailable,2020-06-16 07:00:00+00:00,2,0
+Antwerp,4047CD,first,All deployable channels unavailable,2020-04-02 12:00:00+00:00,1,1
+Antwerp,4047D7,first,All deployable channels unavailable,2020-04-03 10:00:00+00:00,1,1
+Antwerp,4047D7,first,All deployable channels unavailable,2020-06-05 14:00:00+00:00,1,0
+Antwerp,4047E0,first,All deployable channels unavailable,2020-04-02 11:00:00+00:00,1,1
+Antwerp,4047E7,first,All deployable channels unavailable,2020-04-02 09:00:00+00:00,1,1
+Antwerp,40499C,first,All deployable channels unavailable,2020-04-03 11:00:00+00:00,1,1
+Antwerp,40499C,first,All deployable channels unavailable,2020-04-07 09:00:00+00:00,2,2
+Antwerp,40499F,first,All deployable channels unavailable,2020-04-02 09:00:00+00:00,1,1
+Antwerp,4049A6,first,All deployable channels unavailable,2020-04-03 16:00:00+00:00,1,1
+Antwerp,4049A6,first,All deployable channels unavailable,2020-04-07 10:00:00+00:00,2,2
+Antwerp,4049A6,first,All deployable channels unavailable,2020-05-28 08:00:00+00:00,3,2
+Antwerp,4049A6,first,All deployable channels unavailable,2020-06-09 12:00:00+00:00,1,1
+Antwerp,40623F,first,All deployable channels unavailable,2020-04-02 12:00:00+00:00,1,1
+Antwerp,406246,first,All deployable channels unavailable,2020-04-02 09:00:00+00:00,1,1
+Antwerp,406249,first,All deployable channels unavailable,2020-04-02 10:00:00+00:00,1,1
+Antwerp,406249,first,All deployable channels unavailable,2020-06-03 03:00:00+00:00,2,2
+Antwerp,40642B,first,All deployable channels unavailable,2020-04-03 10:00:00+00:00,1,1
+Antwerp,4065D0,first,All deployable channels unavailable,2020-03-26 13:00:00+00:00,1,0
+Antwerp,4065D3,first,All deployable channels unavailable,2020-04-02 13:00:00+00:00,1,1
+Antwerp,4065DA,first,All deployable channels unavailable,2020-04-02 13:00:00+00:00,1,1
+Antwerp,4065DD,first,All deployable channels unavailable,2020-04-03 12:00:00+00:00,2,2
+Antwerp,4065DD,first,All deployable channels unavailable,2020-05-26 16:00:00+00:00,2,2
+Antwerp,4065E0,first,All deployable channels unavailable,2020-03-26 11:00:00+00:00,1,0
+Antwerp,4065E3,first,All deployable channels unavailable,2020-03-26 10:00:00+00:00,1,0
+Antwerp,4067B0,first,All deployable channels unavailable,2020-04-03 08:00:00+00:00,1,1
+Antwerp,4067B3,first,All deployable channels unavailable,2020-04-02 12:00:00+00:00,1,1
+Antwerp,4067BA,first,All deployable channels unavailable,2020-04-03 09:00:00+00:00,1,1
+Antwerp,4067BD,first,All deployable channels unavailable,2020-04-02 10:00:00+00:00,1,1
+Antwerp,408165,first,All deployable channels unavailable,2020-04-02 13:00:00+00:00,1,1
+Antwerp,408168,first,All deployable channels unavailable,2020-04-02 14:00:00+00:00,1,1
+Antwerp,408168,first,All deployable channels unavailable,2020-04-03 07:00:00+00:00,99,96
+Antwerp,408175,first,All deployable channels unavailable,2020-04-03 09:00:00+00:00,1,1
+Antwerp,408178,first,All deployable channels unavailable,2020-06-06 05:00:00+00:00,2,0
+Antwerp,402723,second,All deployable channels unavailable,2021-02-17 12:00:00+00:00,1,1
+Antwerp,402B00,second,All deployable channels unavailable,2021-02-26 11:00:00+00:00,1,1
+Antwerp,4043A7,second,All deployable channels unavailable,2021-02-17 13:00:00+00:00,1,1
+Antwerp,4043AE,second,All deployable channels unavailable,2021-02-17 12:00:00+00:00,1,1
+Antwerp,4047CD,second,All deployable channels unavailable,2021-02-18 11:00:00+00:00,1,1
+Antwerp,4047D7,second,All deployable channels unavailable,2021-02-17 13:00:00+00:00,1,1
+Antwerp,4047DD,second,All deployable channels unavailable,2021-02-18 12:00:00+00:00,1,1
+Antwerp,4047E7,second,All deployable channels unavailable,2021-02-26 08:00:00+00:00,1,1
+Antwerp,4049A6,second,All deployable channels unavailable,2021-02-17 13:00:00+00:00,1,1
+Antwerp,40641B,second,All deployable channels unavailable,2021-02-25 11:00:00+00:00,1,1
+Antwerp,40642B,second,All deployable channels unavailable,2021-02-17 12:00:00+00:00,1,1
+Antwerp,4065D3,second,All deployable channels unavailable,2021-02-26 12:00:00+00:00,1,1
+Antwerp,4065DA,second,All deployable channels unavailable,2021-03-09 16:00:00+00:00,2,2
+Antwerp,4065DA,second,All deployable channels unavailable,2021-03-10 14:00:00+00:00,25,25
+Antwerp,4065E3,second,All deployable channels unavailable,2021-02-24 13:00:00+00:00,1,1
+Antwerp,4065EA,second,All deployable channels unavailable,2021-02-17 12:00:00+00:00,1,1
+Antwerp,4067B3,second,All deployable channels unavailable,2021-02-17 12:00:00+00:00,1,1
+Antwerp,4067BD,second,All deployable channels unavailable,2021-02-17 11:00:00+00:00,1,1
+Antwerp,408165,second,All deployable channels unavailable,2021-02-18 11:00:00+00:00,1,1
+Antwerp,408165,second,All deployable channels unavailable,2021-02-19 09:00:00+00:00,125,123
+Antwerp,408165,second,All deployable channels unavailable,2021-02-25 10:00:00+00:00,294,281
+Antwerp,408165,second,All deployable channels unavailable,2021-04-13 10:00:00+00:00,2,2
+Antwerp,408168,second,All deployable channels unavailable,2021-02-26 11:00:00+00:00,1,1
+Antwerp,408175,second,All deployable channels unavailable,2021-02-25 11:00:00+00:00,1,1
+Antwerp,408178,second,All deployable channels unavailable,2021-02-24 13:00:00+00:00,1,1
+Antwerp,408178,second,All deployable channels unavailable,2021-02-25 17:00:00+00:00,2,2
+Antwerp,408178,second,All deployable channels unavailable,2021-02-26 08:00:00+00:00,1,1
+Oslo,40642E,first,All deployable channels unavailable,2020-10-28 09:00:00+00:00,1,0
+Oslo,425FB3,first,All deployable channels unavailable,2020-09-11 09:00:00+00:00,2,2
+Oslo,425FB4,first,All deployable channels unavailable,2020-09-28 12:00:00+00:00,1,1
+Oslo,426179,first,All deployable channels unavailable,2020-08-26 12:00:00+00:00,1,1
+Oslo,426179,first,All deployable channels unavailable,2020-09-18 10:00:00+00:00,6,6
+Oslo,647D5A,first,All deployable channels unavailable,2020-09-10 12:00:00+00:00,1,1
+Oslo,648B91,first,All deployable channels unavailable,2020-09-09 13:00:00+00:00,1,1
+Oslo,649312,first,All deployable channels unavailable,2020-08-26 07:00:00+00:00,52,52
+Oslo,649526,first,All deployable channels unavailable,2020-08-28 10:00:00+00:00,1,1
+Oslo,649526,first,All deployable channels unavailable,2020-08-29 08:00:00+00:00,270,270
+Oslo,64A292,first,All deployable channels unavailable,2020-09-20 09:00:00+00:00,268,268
+Oslo,64B082,first,All deployable channels unavailable,2020-08-26 12:00:00+00:00,4,4
+Oslo,64B082,first,All deployable channels unavailable,2020-08-27 05:00:00+00:00,846,846
+Oslo,64CB6D,first,All deployable channels unavailable,2020-09-11 09:00:00+00:00,1,1
+Oslo,64CB70,first,All deployable channels unavailable,2020-08-26 07:00:00+00:00,6,6
+Oslo,64CB70,first,All deployable channels unavailable,2020-08-26 20:00:00+00:00,499,499
+Oslo,64E9C5,first,All deployable channels unavailable,2020-09-11 10:00:00+00:00,1,1
+Oslo,64FD0A,first,All deployable channels unavailable,2020-08-26 12:00:00+00:00,1,1
+Oslo,64FD0A,first,All deployable channels unavailable,2020-08-28 09:00:00+00:00,338,338
+Oslo,64FD0A,first,All deployable channels unavailable,2020-09-19 07:00:00+00:00,294,294
+Oslo,64FD11,first,All deployable channels unavailable,2020-09-11 10:00:00+00:00,1,1
+Oslo,65063E,first,All deployable channels unavailable,2020-09-11 10:00:00+00:00,1,1
+Oslo,65063E,first,All deployable channels unavailable,2020-10-14 09:00:00+00:00,1,1
+Oslo,6517DD,first,All deployable channels unavailable,2020-08-21 12:00:00+00:00,1,1
+Oslo,6517DD,first,All deployable channels unavailable,2020-08-26 06:00:00+00:00,7,7
+Oslo,651EF5,first,All deployable channels unavailable,2020-08-28 10:00:00+00:00,1,1
+Oslo,651EFC,first,All deployable channels unavailable,2020-08-26 12:00:00+00:00,1,1
+Oslo,652A32,first,All deployable channels unavailable,2020-09-09 13:00:00+00:00,1,1
+Oslo,652D3A,first,All deployable channels unavailable,2020-08-28 09:00:00+00:00,1,1
+Oslo,652FAF,first,All deployable channels unavailable,2020-09-11 10:00:00+00:00,1,1
+Oslo,653257,first,All deployable channels unavailable,2020-09-09 14:00:00+00:00,1,1
+Oslo,65326C,first,All deployable channels unavailable,2020-08-18 12:00:00+00:00,1,1
+Oslo,65326C,first,All deployable channels unavailable,2020-08-26 12:00:00+00:00,339,339
+Oslo,40816F,second,All deployable channels unavailable,2021-03-12 11:00:00+00:00,1,1
+Oslo,40816F,second,All deployable channels unavailable,2021-03-13 13:00:00+00:00,94,94
+Oslo,40816F,second,All deployable channels unavailable,2021-03-18 12:00:00+00:00,2,2
+Oslo,425FB3,second,All deployable channels unavailable,2021-03-08 14:00:00+00:00,1,1
+Oslo,426178,second,All deployable channels unavailable,2021-03-10 15:00:00+00:00,1,1
+Oslo,426178,second,All deployable channels unavailable,2021-03-14 05:00:00+00:00,1,1
+Oslo,647D5A,second,All deployable channels unavailable,2021-03-10 14:00:00+00:00,1,1
+Oslo,647D5A,second,All deployable channels unavailable,2021-03-13 09:00:00+00:00,125,125
+Oslo,648B91,second,All deployable channels unavailable,2021-03-10 14:00:00+00:00,1,1
+Oslo,649312,second,All deployable channels unavailable,2021-03-08 15:00:00+00:00,1,1
+Oslo,649312,second,All deployable channels unavailable,2021-03-22 21:00:00+00:00,19,19
+Oslo,649526,second,All deployable channels unavailable,2021-03-08 14:00:00+00:00,1,1
+Oslo,64A291,second,All deployable channels unavailable,2021-03-10 14:00:00+00:00,1,1
+Oslo,64A292,second,All deployable channels unavailable,2021-03-09 11:00:00+00:00,72,71
+Oslo,64B082,second,All deployable channels unavailable,2021-03-08 14:00:00+00:00,1,1
+Oslo,64CB6D,second,All deployable channels unavailable,2021-03-11 06:00:00+00:00,29,29
+Oslo,64CB70,second,All deployable channels unavailable,2021-03-10 14:00:00+00:00,1,1
+Oslo,64FD0A,second,All deployable channels unavailable,2021-03-10 14:00:00+00:00,45,45
+Oslo,65063E,second,All deployable channels unavailable,2021-04-07 16:00:00+00:00,39,0
+Oslo,6517DD,second,All deployable channels unavailable,2021-03-12 15:00:00+00:00,1,1
+Oslo,651EF5,second,All deployable channels unavailable,2021-03-13 08:00:00+00:00,99,99
+Oslo,651EF5,second,All deployable channels unavailable,2021-03-21 14:00:00+00:00,50,50
+Oslo,651EF5,second,All deployable channels unavailable,2021-03-23 17:00:00+00:00,23,23
+Oslo,651EFC,second,All deployable channels unavailable,2021-03-09 11:00:00+00:00,27,26
+Oslo,652A32,second,All deployable channels unavailable,2021-01-19 14:00:00+00:00,1,0
+Oslo,652D3A,second,All deployable channels unavailable,2021-03-10 15:00:00+00:00,1,1
+Oslo,653257,second,All deployable channels unavailable,2021-03-08 15:00:00+00:00,1,1
+Oslo,653257,second,All deployable channels unavailable,2021-03-13 07:00:00+00:00,126,126
+Oslo,653257,second,All deployable channels unavailable,2021-03-19 02:00:00+00:00,110,110
+Oslo,65325E,second,All deployable channels unavailable,2021-03-29 09:00:00+00:00,1,1
+Oslo,65326C,second,All deployable channels unavailable,2021-03-10 13:00:00+00:00,1,1
+Zagreb,4047D0,first,All deployable channels unavailable,2020-05-11 09:00:00+00:00,1,0
+Zagreb,40641E,first,All deployable channels unavailable,2020-06-05 11:00:00+00:00,2,2
+Zagreb,427906,first,All deployable channels unavailable,2020-05-21 12:00:00+00:00,1,1
+Zagreb,427906,first,All deployable channels unavailable,2020-07-15 07:00:00+00:00,55,53
+Zagreb,427906,first,All deployable channels unavailable,2020-07-27 09:00:00+00:00,2,2
+Zagreb,427907,first,All deployable channels unavailable,2020-05-22 09:00:00+00:00,1,1
+Zagreb,428164,first,All deployable channels unavailable,2020-05-18 13:00:00+00:00,1,1
+Zagreb,428164,first,All deployable channels unavailable,2020-05-21 09:00:00+00:00,1,1
+Zagreb,428164,first,All deployable channels unavailable,2020-06-05 11:00:00+00:00,2,2
+Zagreb,42816D,first,All deployable channels unavailable,2020-05-21 11:00:00+00:00,1,1
+Zagreb,648169,first,All deployable channels unavailable,2020-05-18 12:00:00+00:00,1,1
+Zagreb,64876B,first,All deployable channels unavailable,2020-05-21 09:00:00+00:00,1,1
+Zagreb,649738,first,All deployable channels unavailable,2020-07-13 11:00:00+00:00,2,2
+Zagreb,64C225,first,All deployable channels unavailable,2020-05-18 13:00:00+00:00,1,1
+Zagreb,64C52B,first,All deployable channels unavailable,2020-05-21 13:00:00+00:00,1,1
+Zagreb,64C52B,first,All deployable channels unavailable,2020-05-22 08:00:00+00:00,4,4
+Zagreb,652A38,first,All deployable channels unavailable,2020-05-21 12:00:00+00:00,1,1
+Zagreb,427906,second,All deployable channels unavailable,2021-04-01 21:00:00+00:00,2,2
+Zagreb,42816D,second,All deployable channels unavailable,2021-04-13 21:00:00+00:00,1,0
+Zagreb,648157,second,All deployable channels unavailable,2021-03-01 01:00:00+00:00,1,0
+Zagreb,64876B,second,All deployable channels unavailable,2021-03-02 14:00:00+00:00,1,0
+Zagreb,64876B,second,All deployable channels unavailable,2021-03-04 12:00:00+00:00,1,0
+Zagreb,64C225,second,All deployable channels unavailable,2021-03-03 08:00:00+00:00,30,0

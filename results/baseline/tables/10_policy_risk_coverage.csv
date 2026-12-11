@@ -1,0 +1,541 @@
+scenario,point,rule_offset_ppm,coverage,excess_risk,high_coverage,design,test_city
+observed_availability,sensitivity,-0.1,0.94925583,0.06486688,0.94833525,temporal,Antwerp
+observed_availability,sensitivity,-0.05,0.98099432,0.045354236,0.97519099,temporal,Antwerp
+observed_availability,selected,0,0.98151787,0.027911096,0.97541612,temporal,Antwerp
+observed_availability,sensitivity,0.05,0.98151787,0.027686466,0.97541612,temporal,Antwerp
+observed_availability,sensitivity,0.1,0.98151787,0.02764154,0.97541612,temporal,Antwerp
+observed_availability,sensitivity,0.2,0.98151787,0.02764154,0.97541612,temporal,Antwerp
+observed_availability,sensitivity,0.4,0.98166779,0.027637319,0.97541612,temporal,Antwerp
+observed_availability,sensitivity,0.8,0.98166779,0.027637319,0.97541612,temporal,Antwerp
+observed_availability,ungated fallback,,0.98166779,0.027637319,0.97541612,temporal,Antwerp
+observed_co_unavailable,sensitivity,-0.1,0.021978022,0,0.0050761421,temporal,Antwerp
+observed_co_unavailable,sensitivity,-0.05,0.021978022,0,0.0050761421,temporal,Antwerp
+observed_co_unavailable,selected,0,0.032234432,0,0.0093062606,temporal,Antwerp
+observed_co_unavailable,sensitivity,0.05,0.032234432,0,0.0093062606,temporal,Antwerp
+observed_co_unavailable,sensitivity,0.1,0.032234432,0,0.0093062606,temporal,Antwerp
+observed_co_unavailable,sensitivity,0.2,0.032234432,0,0.0093062606,temporal,Antwerp
+observed_co_unavailable,sensitivity,0.4,0.032234432,0,0.0093062606,temporal,Antwerp
+observed_co_unavailable,sensitivity,0.8,0.032234432,0,0.0093062606,temporal,Antwerp
+observed_co_unavailable,ungated fallback,,0.032234432,0,0.0093062606,temporal,Antwerp
+co_dropout_1h,sensitivity,-0.1,0.99843537,0.070862412,0.99889989,temporal,Antwerp
+co_dropout_1h,sensitivity,-0.05,1,0.071023648,1,temporal,Antwerp
+co_dropout_1h,selected,0,1,0.071023648,1,temporal,Antwerp
+co_dropout_1h,sensitivity,0.05,1,0.071023648,1,temporal,Antwerp
+co_dropout_1h,sensitivity,0.1,1,0.071023648,1,temporal,Antwerp
+co_dropout_1h,sensitivity,0.2,1,0.071023648,1,temporal,Antwerp
+co_dropout_1h,sensitivity,0.4,1,0.071023648,1,temporal,Antwerp
+co_dropout_1h,sensitivity,0.8,1,0.071023648,1,temporal,Antwerp
+co_dropout_1h,ungated fallback,,1,0.071023648,1,temporal,Antwerp
+co_dropout_6h,sensitivity,-0.1,0.97505095,0.068466937,0.981276,temporal,Antwerp
+co_dropout_6h,sensitivity,-0.05,0.99960781,0.067734459,1,temporal,Antwerp
+co_dropout_6h,selected,0,1,0.067707894,1,temporal,Antwerp
+co_dropout_6h,sensitivity,0.05,1,0.067707894,1,temporal,Antwerp
+co_dropout_6h,sensitivity,0.1,1,0.067707894,1,temporal,Antwerp
+co_dropout_6h,sensitivity,0.2,1,0.067707894,1,temporal,Antwerp
+co_dropout_6h,sensitivity,0.4,1,0.067707894,1,temporal,Antwerp
+co_dropout_6h,sensitivity,0.8,1,0.067707894,1,temporal,Antwerp
+co_dropout_6h,ungated fallback,,1,0.067707894,1,temporal,Antwerp
+co_dropout_24h,sensitivity,-0.1,0.967624,0.069710169,0.96779315,temporal,Antwerp
+co_dropout_24h,sensitivity,-0.05,1,0.068056411,1,temporal,Antwerp
+co_dropout_24h,selected,0,1,0.068056411,1,temporal,Antwerp
+co_dropout_24h,sensitivity,0.05,1,0.068056411,1,temporal,Antwerp
+co_dropout_24h,sensitivity,0.1,1,0.068056411,1,temporal,Antwerp
+co_dropout_24h,sensitivity,0.2,1,0.068056411,1,temporal,Antwerp
+co_dropout_24h,sensitivity,0.4,1,0.068056411,1,temporal,Antwerp
+co_dropout_24h,sensitivity,0.8,1,0.068056411,1,temporal,Antwerp
+co_dropout_24h,ungated fallback,,1,0.068056411,1,temporal,Antwerp
+gas_outage_6h,sensitivity,-0.1,0.33439208,0.041305143,0.33316473,temporal,Antwerp
+gas_outage_6h,sensitivity,-0.05,0.33439208,0.041305143,0.33316473,temporal,Antwerp
+gas_outage_6h,selected,0,0.49841559,0.044172682,0.49961458,temporal,Antwerp
+gas_outage_6h,sensitivity,0.05,0.49841559,0.044172682,0.49961458,temporal,Antwerp
+gas_outage_6h,sensitivity,0.1,0.49841559,0.044172682,0.49961458,temporal,Antwerp
+gas_outage_6h,sensitivity,0.2,0.49841559,0.044172682,0.49961458,temporal,Antwerp
+gas_outage_6h,sensitivity,0.4,0.49841559,0.044172682,0.49961458,temporal,Antwerp
+gas_outage_6h,sensitivity,0.8,0.49841559,0.044172682,0.49961458,temporal,Antwerp
+gas_outage_6h,ungated fallback,,0.49841559,0.044172682,0.49961458,temporal,Antwerp
+device_outage_6h,sensitivity,-0.1,0.33119352,0.040385589,0.33241055,temporal,Antwerp
+device_outage_6h,sensitivity,-0.05,0.33119352,0.040385589,0.33241055,temporal,Antwerp
+device_outage_6h,selected,0,0.49753211,0.043656116,0.49893075,temporal,Antwerp
+device_outage_6h,sensitivity,0.05,0.49753211,0.043656116,0.49893075,temporal,Antwerp
+device_outage_6h,sensitivity,0.1,0.49753211,0.043656116,0.49893075,temporal,Antwerp
+device_outage_6h,sensitivity,0.2,0.49753211,0.043656116,0.49893075,temporal,Antwerp
+device_outage_6h,sensitivity,0.4,0.49753211,0.043656116,0.49893075,temporal,Antwerp
+device_outage_6h,sensitivity,0.8,0.49753211,0.043656116,0.49893075,temporal,Antwerp
+device_outage_6h,ungated fallback,,0.49753211,0.043656116,0.49893075,temporal,Antwerp
+device_outage_24h,sensitivity,-0.1,0.081594819,0.044833834,0.083623956,temporal,Antwerp
+device_outage_24h,sensitivity,-0.05,0.081594819,0.044833834,0.083623956,temporal,Antwerp
+device_outage_24h,selected,0,0.12259113,0.046434588,0.1227642,temporal,Antwerp
+device_outage_24h,sensitivity,0.05,0.12259113,0.046434588,0.1227642,temporal,Antwerp
+device_outage_24h,sensitivity,0.1,0.12259113,0.046434588,0.1227642,temporal,Antwerp
+device_outage_24h,sensitivity,0.2,0.12259113,0.046434588,0.1227642,temporal,Antwerp
+device_outage_24h,sensitivity,0.4,0.12259113,0.046434588,0.1227642,temporal,Antwerp
+device_outage_24h,sensitivity,0.8,0.12259113,0.046434588,0.1227642,temporal,Antwerp
+device_outage_24h,ungated fallback,,0.12259113,0.046434588,0.1227642,temporal,Antwerp
+co_offset_24h,sensitivity,-0.1,0.97029852,0.066066024,0.96440996,temporal,Antwerp
+co_offset_24h,sensitivity,-0.05,0.99973228,0.049979924,1,temporal,Antwerp
+co_offset_24h,selected,0,1,0.03165077,1,temporal,Antwerp
+co_offset_24h,sensitivity,0.05,1,0.031437238,1,temporal,Antwerp
+co_offset_24h,sensitivity,0.1,1,0.031437238,1,temporal,Antwerp
+co_offset_24h,sensitivity,0.2,1,0.031437238,1,temporal,Antwerp
+co_offset_24h,sensitivity,0.4,1,0.031437238,1,temporal,Antwerp
+co_offset_24h,sensitivity,0.8,1,0.031437238,1,temporal,Antwerp
+co_offset_24h,ungated fallback,,1,0.031437238,1,temporal,Antwerp
+co_drift_24h,sensitivity,-0.1,0.98166123,0.068021449,0.97988041,temporal,Antwerp
+co_drift_24h,sensitivity,-0.05,0.99938989,0.049236916,1,temporal,Antwerp
+co_drift_24h,selected,0,1,0.030614593,1,temporal,Antwerp
+co_drift_24h,sensitivity,0.05,1,0.030384558,1,temporal,Antwerp
+co_drift_24h,sensitivity,0.1,1,0.030384558,1,temporal,Antwerp
+co_drift_24h,sensitivity,0.2,1,0.030384558,1,temporal,Antwerp
+co_drift_24h,sensitivity,0.4,1,0.030384558,1,temporal,Antwerp
+co_drift_24h,sensitivity,0.8,1,0.030384558,1,temporal,Antwerp
+co_drift_24h,ungated fallback,,1,0.030384558,1,temporal,Antwerp
+observed_availability,sensitivity,-0.1,0.96859904,0.028806032,0.95996093,held_out_city,Antwerp
+observed_availability,sensitivity,-0.05,0.96862109,0.028805376,0.95996093,held_out_city,Antwerp
+observed_availability,selected,0,0.96885802,0.028798332,0.96022679,held_out_city,Antwerp
+observed_availability,sensitivity,0.05,0.96896826,0.028795055,0.96022679,held_out_city,Antwerp
+observed_availability,sensitivity,0.1,0.9811166,0.040820665,0.97565841,held_out_city,Antwerp
+observed_availability,sensitivity,0.2,0.98166779,0.041359233,0.97596399,held_out_city,Antwerp
+observed_availability,sensitivity,0.4,0.98166779,0.041359233,0.97596399,held_out_city,Antwerp
+observed_availability,sensitivity,0.8,0.98166779,0.041359233,0.97596399,held_out_city,Antwerp
+observed_availability,ungated fallback,,0.98166779,0.029096329,0.97596399,held_out_city,Antwerp
+observed_co_unavailable,sensitivity,-0.1,0.021978022,0,0.0067567568,held_out_city,Antwerp
+observed_co_unavailable,sensitivity,-0.05,0.021978022,0,0.0067567568,held_out_city,Antwerp
+observed_co_unavailable,selected,0,0.032234432,0,0.012762763,held_out_city,Antwerp
+observed_co_unavailable,sensitivity,0.05,0.032234432,0,0.012762763,held_out_city,Antwerp
+observed_co_unavailable,sensitivity,0.1,0.032234432,0,0.012762763,held_out_city,Antwerp
+observed_co_unavailable,sensitivity,0.2,0.032234432,0,0.012762763,held_out_city,Antwerp
+observed_co_unavailable,sensitivity,0.4,0.032234432,0,0.012762763,held_out_city,Antwerp
+observed_co_unavailable,sensitivity,0.8,0.032234432,0,0.012762763,held_out_city,Antwerp
+observed_co_unavailable,ungated fallback,,0.032234432,0,0.012762763,held_out_city,Antwerp
+co_dropout_1h,sensitivity,-0.1,0.99843537,0.05833455,0.99626517,held_out_city,Antwerp
+co_dropout_1h,sensitivity,-0.05,0.99843537,0.075741766,0.99626517,held_out_city,Antwerp
+co_dropout_1h,selected,0,0.99843537,0.078903175,0.99626517,held_out_city,Antwerp
+co_dropout_1h,sensitivity,0.05,0.99843537,0.080231785,0.99626517,held_out_city,Antwerp
+co_dropout_1h,sensitivity,0.1,1,0.080378361,1,held_out_city,Antwerp
+co_dropout_1h,sensitivity,0.2,1,0.080541626,1,held_out_city,Antwerp
+co_dropout_1h,sensitivity,0.4,1,0.080541626,1,held_out_city,Antwerp
+co_dropout_1h,sensitivity,0.8,1,0.080541626,1,held_out_city,Antwerp
+co_dropout_1h,ungated fallback,,1,0.095307772,1,held_out_city,Antwerp
+co_dropout_6h,sensitivity,-0.1,0.47662106,0.060107007,0.46134212,held_out_city,Antwerp
+co_dropout_6h,sensitivity,-0.05,0.49215622,0.075276483,0.48696569,held_out_city,Antwerp
+co_dropout_6h,selected,0,0.97505095,0.080526977,0.97835915,held_out_city,Antwerp
+co_dropout_6h,sensitivity,0.05,0.97511365,0.080250762,0.97835915,held_out_city,Antwerp
+co_dropout_6h,sensitivity,0.1,0.99960781,0.08620745,1,held_out_city,Antwerp
+co_dropout_6h,sensitivity,0.2,1,0.08665896,1,held_out_city,Antwerp
+co_dropout_6h,sensitivity,0.4,1,0.08665896,1,held_out_city,Antwerp
+co_dropout_6h,sensitivity,0.8,1,0.08665896,1,held_out_city,Antwerp
+co_dropout_6h,ungated fallback,,1,0.09221461,1,held_out_city,Antwerp
+co_dropout_24h,sensitivity,-0.1,0.12102342,0.059802462,0.11788597,held_out_city,Antwerp
+co_dropout_24h,sensitivity,-0.05,0.12619909,0.07938871,0.12447974,held_out_city,Antwerp
+co_dropout_24h,selected,0,0.967624,0.078320597,0.96836483,held_out_city,Antwerp
+co_dropout_24h,sensitivity,0.05,0.967624,0.078256968,0.96836483,held_out_city,Antwerp
+co_dropout_24h,sensitivity,0.1,1,0.089654159,1,held_out_city,Antwerp
+co_dropout_24h,sensitivity,0.2,1,0.089684371,1,held_out_city,Antwerp
+co_dropout_24h,sensitivity,0.4,1,0.089684371,1,held_out_city,Antwerp
+co_dropout_24h,sensitivity,0.8,1,0.089684371,1,held_out_city,Antwerp
+co_dropout_24h,ungated fallback,,1,0.090817213,1,held_out_city,Antwerp
+gas_outage_6h,sensitivity,-0.1,0.33439208,0.053252765,0.3315656,held_out_city,Antwerp
+gas_outage_6h,sensitivity,-0.05,0.33439208,0.053252765,0.3315656,held_out_city,Antwerp
+gas_outage_6h,selected,0,0.49841559,0.056602081,0.49980046,held_out_city,Antwerp
+gas_outage_6h,sensitivity,0.05,0.49841559,0.056602081,0.49980046,held_out_city,Antwerp
+gas_outage_6h,sensitivity,0.1,0.49841559,0.056602081,0.49980046,held_out_city,Antwerp
+gas_outage_6h,sensitivity,0.2,0.49841559,0.056602081,0.49980046,held_out_city,Antwerp
+gas_outage_6h,sensitivity,0.4,0.49841559,0.056602081,0.49980046,held_out_city,Antwerp
+gas_outage_6h,sensitivity,0.8,0.49841559,0.056602081,0.49980046,held_out_city,Antwerp
+gas_outage_6h,ungated fallback,,0.49841559,0.056602081,0.49980046,held_out_city,Antwerp
+device_outage_6h,sensitivity,-0.1,0.33119352,0.049991669,0.33536593,held_out_city,Antwerp
+device_outage_6h,sensitivity,-0.05,0.33119352,0.049991669,0.33536593,held_out_city,Antwerp
+device_outage_6h,selected,0,0.49753211,0.054698977,0.50110651,held_out_city,Antwerp
+device_outage_6h,sensitivity,0.05,0.49753211,0.054698977,0.50110651,held_out_city,Antwerp
+device_outage_6h,sensitivity,0.1,0.49753211,0.054698977,0.50110651,held_out_city,Antwerp
+device_outage_6h,sensitivity,0.2,0.49753211,0.054698977,0.50110651,held_out_city,Antwerp
+device_outage_6h,sensitivity,0.4,0.49753211,0.054698977,0.50110651,held_out_city,Antwerp
+device_outage_6h,sensitivity,0.8,0.49753211,0.054698977,0.50110651,held_out_city,Antwerp
+device_outage_6h,ungated fallback,,0.49753211,0.054698977,0.50110651,held_out_city,Antwerp
+device_outage_24h,sensitivity,-0.1,0.081594819,0.056963249,0.08210598,held_out_city,Antwerp
+device_outage_24h,sensitivity,-0.05,0.081594819,0.056963249,0.08210598,held_out_city,Antwerp
+device_outage_24h,selected,0,0.12259113,0.057764613,0.12330377,held_out_city,Antwerp
+device_outage_24h,sensitivity,0.05,0.12259113,0.057764613,0.12330377,held_out_city,Antwerp
+device_outage_24h,sensitivity,0.1,0.12259113,0.057764613,0.12330377,held_out_city,Antwerp
+device_outage_24h,sensitivity,0.2,0.12259113,0.057764613,0.12330377,held_out_city,Antwerp
+device_outage_24h,sensitivity,0.4,0.12259113,0.057764613,0.12330377,held_out_city,Antwerp
+device_outage_24h,sensitivity,0.8,0.12259113,0.057764613,0.12330377,held_out_city,Antwerp
+device_outage_24h,ungated fallback,,0.12259113,0.057764613,0.12330377,held_out_city,Antwerp
+co_offset_24h,sensitivity,-0.1,0.98924815,0.030908445,0.98081878,held_out_city,Antwerp
+co_offset_24h,sensitivity,-0.05,0.98924815,0.030908445,0.98081878,held_out_city,Antwerp
+co_offset_24h,selected,0,0.98924815,0.030908445,0.98081878,held_out_city,Antwerp
+co_offset_24h,sensitivity,0.05,0.98927443,0.030907624,0.98081878,held_out_city,Antwerp
+co_offset_24h,sensitivity,0.1,0.99908907,0.040427583,0.99957565,held_out_city,Antwerp
+co_offset_24h,sensitivity,0.2,1,0.041301689,1,held_out_city,Antwerp
+co_offset_24h,sensitivity,0.4,1,0.041301689,1,held_out_city,Antwerp
+co_offset_24h,sensitivity,0.8,1,0.041301689,1,held_out_city,Antwerp
+co_offset_24h,ungated fallback,,1,0.031376237,1,held_out_city,Antwerp
+co_drift_24h,sensitivity,-0.1,0.98656235,0.031933777,0.98201275,held_out_city,Antwerp
+co_drift_24h,sensitivity,-0.05,0.98656235,0.031933777,0.98201275,held_out_city,Antwerp
+co_drift_24h,selected,0,0.98656235,0.031933777,0.98201275,held_out_city,Antwerp
+co_drift_24h,sensitivity,0.05,0.98656235,0.031933777,0.98201275,held_out_city,Antwerp
+co_drift_24h,sensitivity,0.1,0.99897754,0.043964805,0.99955973,held_out_city,Antwerp
+co_drift_24h,sensitivity,0.2,1,0.044942317,1,held_out_city,Antwerp
+co_drift_24h,sensitivity,0.4,1,0.044942317,1,held_out_city,Antwerp
+co_drift_24h,sensitivity,0.8,1,0.044942317,1,held_out_city,Antwerp
+co_drift_24h,ungated fallback,,1,0.03159302,1,held_out_city,Antwerp
+observed_availability,sensitivity,-0.1,0.87905928,0.12481359,0.72879936,temporal,Oslo
+observed_availability,sensitivity,-0.05,0.97307347,0.15899488,0.9881047,temporal,Oslo
+observed_availability,selected,0,0.97770802,0.15053971,0.98967695,temporal,Oslo
+observed_availability,sensitivity,0.05,0.97916998,0.15154039,0.98967695,temporal,Oslo
+observed_availability,sensitivity,0.1,0.97920371,0.15137222,0.98967695,temporal,Oslo
+observed_availability,sensitivity,0.2,0.97920371,0.15135499,0.98967695,temporal,Oslo
+observed_availability,sensitivity,0.4,0.97920371,0.15098404,0.98967695,temporal,Oslo
+observed_availability,sensitivity,0.8,0.97920371,0.15005508,0.98967695,temporal,Oslo
+observed_availability,ungated fallback,,0.97920371,0.14668362,0.98967695,temporal,Oslo
+observed_co_unavailable,sensitivity,-0.1,0.033032152,0.14190719,0.049957483,temporal,Oslo
+observed_co_unavailable,sensitivity,-0.05,0.033032152,0.14190719,0.049957483,temporal,Oslo
+observed_co_unavailable,selected,0,0.10000584,0.17844353,0.1519983,temporal,Oslo
+observed_co_unavailable,sensitivity,0.05,0.10000584,0.17844353,0.1519983,temporal,Oslo
+observed_co_unavailable,sensitivity,0.1,0.10000584,0.17844353,0.1519983,temporal,Oslo
+observed_co_unavailable,sensitivity,0.2,0.10000584,0.17844353,0.1519983,temporal,Oslo
+observed_co_unavailable,sensitivity,0.4,0.10000584,0.17844353,0.1519983,temporal,Oslo
+observed_co_unavailable,sensitivity,0.8,0.10000584,0.17844353,0.1519983,temporal,Oslo
+observed_co_unavailable,ungated fallback,,0.10000584,0.17844353,0.1519983,temporal,Oslo
+co_dropout_1h,sensitivity,-0.1,0.99834267,0.097205401,1,temporal,Oslo
+co_dropout_1h,sensitivity,-0.05,0.99834267,0.097336337,1,temporal,Oslo
+co_dropout_1h,selected,0,1,0.098647163,1,temporal,Oslo
+co_dropout_1h,sensitivity,0.05,1,0.098647163,1,temporal,Oslo
+co_dropout_1h,sensitivity,0.1,1,0.098647163,1,temporal,Oslo
+co_dropout_1h,sensitivity,0.2,1,0.1000415,1,temporal,Oslo
+co_dropout_1h,sensitivity,0.4,1,0.10329287,1,temporal,Oslo
+co_dropout_1h,sensitivity,0.8,1,0.10661951,1,temporal,Oslo
+co_dropout_1h,ungated fallback,,1,0.10803563,1,temporal,Oslo
+co_dropout_6h,sensitivity,-0.1,0.49912954,0.18718163,0.47848306,temporal,Oslo
+co_dropout_6h,sensitivity,-0.05,0.97109848,0.1938839,0.99131228,temporal,Oslo
+co_dropout_6h,selected,0,0.99948719,0.19285518,1,temporal,Oslo
+co_dropout_6h,sensitivity,0.05,0.99975306,0.19312347,1,temporal,Oslo
+co_dropout_6h,sensitivity,0.1,1,0.19342026,1,temporal,Oslo
+co_dropout_6h,sensitivity,0.2,1,0.19416971,1,temporal,Oslo
+co_dropout_6h,sensitivity,0.4,1,0.19508038,1,temporal,Oslo
+co_dropout_6h,sensitivity,0.8,1,0.19658547,1,temporal,Oslo
+co_dropout_6h,ungated fallback,,1,0.19697615,1,temporal,Oslo
+co_dropout_24h,sensitivity,-0.1,0.13517535,0.22573794,0.13054652,temporal,Oslo
+co_dropout_24h,sensitivity,-0.05,0.96136949,0.21128654,0.93418311,temporal,Oslo
+co_dropout_24h,selected,0,0.9999554,0.22499038,1,temporal,Oslo
+co_dropout_24h,sensitivity,0.05,0.9999554,0.22499038,1,temporal,Oslo
+co_dropout_24h,sensitivity,0.1,1,0.22498034,1,temporal,Oslo
+co_dropout_24h,sensitivity,0.2,1,0.22519083,1,temporal,Oslo
+co_dropout_24h,sensitivity,0.4,1,0.22537551,1,temporal,Oslo
+co_dropout_24h,sensitivity,0.8,1,0.22568004,1,temporal,Oslo
+co_dropout_24h,ungated fallback,,1,0.22568004,1,temporal,Oslo
+gas_outage_6h,sensitivity,-0.1,0.33713507,0.099088399,0.3321411,temporal,Oslo
+gas_outage_6h,sensitivity,-0.05,0.33713507,0.099088399,0.3321411,temporal,Oslo
+gas_outage_6h,selected,0,0.50425825,0.10197301,0.50171994,temporal,Oslo
+gas_outage_6h,sensitivity,0.05,0.50425825,0.10197301,0.50171994,temporal,Oslo
+gas_outage_6h,sensitivity,0.1,0.50425825,0.10197301,0.50171994,temporal,Oslo
+gas_outage_6h,sensitivity,0.2,0.50425825,0.10197301,0.50171994,temporal,Oslo
+gas_outage_6h,sensitivity,0.4,0.50425825,0.10197301,0.50171994,temporal,Oslo
+gas_outage_6h,sensitivity,0.8,0.50425825,0.10197301,0.50171994,temporal,Oslo
+gas_outage_6h,ungated fallback,,0.50425825,0.10197301,0.50171994,temporal,Oslo
+device_outage_6h,sensitivity,-0.1,0.33535357,0.12358382,0.3486434,temporal,Oslo
+device_outage_6h,sensitivity,-0.05,0.33535357,0.12358382,0.3486434,temporal,Oslo
+device_outage_6h,selected,0,0.50124877,0.12038606,0.51061424,temporal,Oslo
+device_outage_6h,sensitivity,0.05,0.50124877,0.12038606,0.51061424,temporal,Oslo
+device_outage_6h,sensitivity,0.1,0.50124877,0.12038606,0.51061424,temporal,Oslo
+device_outage_6h,sensitivity,0.2,0.50124877,0.12038606,0.51061424,temporal,Oslo
+device_outage_6h,sensitivity,0.4,0.50124877,0.12038606,0.51061424,temporal,Oslo
+device_outage_6h,sensitivity,0.8,0.50124877,0.12038606,0.51061424,temporal,Oslo
+device_outage_6h,ungated fallback,,0.50124877,0.12038606,0.51061424,temporal,Oslo
+device_outage_24h,sensitivity,-0.1,0.088499387,0.12366707,0.08522358,temporal,Oslo
+device_outage_24h,sensitivity,-0.05,0.088499387,0.12366707,0.08522358,temporal,Oslo
+device_outage_24h,selected,0,0.13168512,0.12466899,0.12624525,temporal,Oslo
+device_outage_24h,sensitivity,0.05,0.13168512,0.12466899,0.12624525,temporal,Oslo
+device_outage_24h,sensitivity,0.1,0.13168512,0.12466899,0.12624525,temporal,Oslo
+device_outage_24h,sensitivity,0.2,0.13168512,0.12466899,0.12624525,temporal,Oslo
+device_outage_24h,sensitivity,0.4,0.13168512,0.12466899,0.12624525,temporal,Oslo
+device_outage_24h,sensitivity,0.8,0.13168512,0.12466899,0.12624525,temporal,Oslo
+device_outage_24h,ungated fallback,,0.13168512,0.12466899,0.12624525,temporal,Oslo
+co_offset_24h,sensitivity,-0.1,0.90259099,0.077155329,0.71280174,temporal,Oslo
+co_offset_24h,sensitivity,-0.05,0.9961237,0.11800325,0.99758365,temporal,Oslo
+co_offset_24h,selected,0,0.99989616,0.11035404,1,temporal,Oslo
+co_offset_24h,sensitivity,0.05,0.99989616,0.10992637,1,temporal,Oslo
+co_offset_24h,sensitivity,0.1,1,0.1097895,1,temporal,Oslo
+co_offset_24h,sensitivity,0.2,1,0.10967503,1,temporal,Oslo
+co_offset_24h,sensitivity,0.4,1,0.10889283,1,temporal,Oslo
+co_offset_24h,sensitivity,0.8,1,0.10805571,1,temporal,Oslo
+co_offset_24h,ungated fallback,,1,0.10726876,1,temporal,Oslo
+co_drift_24h,sensitivity,-0.1,0.91050249,0.11522184,0.74168803,temporal,Oslo
+co_drift_24h,sensitivity,-0.05,0.99421831,0.14772117,0.99846476,temporal,Oslo
+co_drift_24h,selected,0,1,0.14516475,1,temporal,Oslo
+co_drift_24h,sensitivity,0.05,1,0.14478569,1,temporal,Oslo
+co_drift_24h,sensitivity,0.1,1,0.14466526,1,temporal,Oslo
+co_drift_24h,sensitivity,0.2,1,0.14466526,1,temporal,Oslo
+co_drift_24h,sensitivity,0.4,1,0.14421557,1,temporal,Oslo
+co_drift_24h,sensitivity,0.8,1,0.1428803,1,temporal,Oslo
+co_drift_24h,ungated fallback,,1,0.14062564,1,temporal,Oslo
+observed_availability,sensitivity,-0.1,0.97862305,0.11675039,0.983411,held_out_city,Oslo
+observed_availability,sensitivity,-0.05,0.97862305,0.11680209,0.983411,held_out_city,Oslo
+observed_availability,selected,0,0.97920371,0.11680172,0.98412419,held_out_city,Oslo
+observed_availability,sensitivity,0.05,0.97920371,0.11680172,0.98412419,held_out_city,Oslo
+observed_availability,sensitivity,0.1,0.97920371,0.11680172,0.98412419,held_out_city,Oslo
+observed_availability,sensitivity,0.2,0.97920371,0.11680172,0.98412419,held_out_city,Oslo
+observed_availability,sensitivity,0.4,0.97920371,0.11680172,0.98412419,held_out_city,Oslo
+observed_availability,sensitivity,0.8,0.97920371,0.11680172,0.98412419,held_out_city,Oslo
+observed_availability,ungated fallback,,0.97920371,0.11680172,0.98412419,held_out_city,Oslo
+observed_co_unavailable,sensitivity,-0.1,0.033032152,0.16846293,0.024073093,held_out_city,Oslo
+observed_co_unavailable,sensitivity,-0.05,0.033032152,0.17617266,0.024073093,held_out_city,Oslo
+observed_co_unavailable,selected,0,0.10000584,0.16344724,0.12273129,held_out_city,Oslo
+observed_co_unavailable,sensitivity,0.05,0.10000584,0.16344724,0.12273129,held_out_city,Oslo
+observed_co_unavailable,sensitivity,0.1,0.10000584,0.16344724,0.12273129,held_out_city,Oslo
+observed_co_unavailable,sensitivity,0.2,0.10000584,0.16344724,0.12273129,held_out_city,Oslo
+observed_co_unavailable,sensitivity,0.4,0.10000584,0.16344724,0.12273129,held_out_city,Oslo
+observed_co_unavailable,sensitivity,0.8,0.10000584,0.16344724,0.12273129,held_out_city,Oslo
+observed_co_unavailable,ungated fallback,,0.10000584,0.16344724,0.12273129,held_out_city,Oslo
+co_dropout_1h,sensitivity,-0.1,0.99834267,0.097928146,0.99975149,held_out_city,Oslo
+co_dropout_1h,sensitivity,-0.05,0.99834267,0.10233009,0.99975149,held_out_city,Oslo
+co_dropout_1h,selected,0,1,0.10259622,1,held_out_city,Oslo
+co_dropout_1h,sensitivity,0.05,1,0.10259622,1,held_out_city,Oslo
+co_dropout_1h,sensitivity,0.1,1,0.10259622,1,held_out_city,Oslo
+co_dropout_1h,sensitivity,0.2,1,0.10259622,1,held_out_city,Oslo
+co_dropout_1h,sensitivity,0.4,1,0.10259622,1,held_out_city,Oslo
+co_dropout_1h,sensitivity,0.8,1,0.10259622,1,held_out_city,Oslo
+co_dropout_1h,ungated fallback,,1,0.10259622,1,held_out_city,Oslo
+co_dropout_6h,sensitivity,-0.1,0.49167406,0.13000438,0.49032767,held_out_city,Oslo
+co_dropout_6h,sensitivity,-0.05,0.97201073,0.14822974,0.98354866,held_out_city,Oslo
+co_dropout_6h,selected,0,0.99948719,0.14467081,0.99964025,held_out_city,Oslo
+co_dropout_6h,sensitivity,0.05,0.99975306,0.14463234,0.99964025,held_out_city,Oslo
+co_dropout_6h,sensitivity,0.1,1,0.14459662,1,held_out_city,Oslo
+co_dropout_6h,sensitivity,0.2,1,0.14459662,1,held_out_city,Oslo
+co_dropout_6h,sensitivity,0.4,1,0.14459662,1,held_out_city,Oslo
+co_dropout_6h,sensitivity,0.8,1,0.14459662,1,held_out_city,Oslo
+co_dropout_6h,ungated fallback,,1,0.14459662,1,held_out_city,Oslo
+co_dropout_24h,sensitivity,-0.1,0.13552975,0.20183716,0.13462355,held_out_city,Oslo
+co_dropout_24h,sensitivity,-0.05,0.96166672,0.18933649,0.96009591,held_out_city,Oslo
+co_dropout_24h,selected,0,0.9999554,0.19356338,0.999933,held_out_city,Oslo
+co_dropout_24h,sensitivity,0.05,0.9999554,0.19356338,0.999933,held_out_city,Oslo
+co_dropout_24h,sensitivity,0.1,1,0.19355475,1,held_out_city,Oslo
+co_dropout_24h,sensitivity,0.2,1,0.19355475,1,held_out_city,Oslo
+co_dropout_24h,sensitivity,0.4,1,0.19355475,1,held_out_city,Oslo
+co_dropout_24h,sensitivity,0.8,1,0.19355475,1,held_out_city,Oslo
+co_dropout_24h,ungated fallback,,1,0.19355475,1,held_out_city,Oslo
+gas_outage_6h,sensitivity,-0.1,0.33713507,0.10423076,0.33564731,held_out_city,Oslo
+gas_outage_6h,sensitivity,-0.05,0.33713507,0.10423076,0.33564731,held_out_city,Oslo
+gas_outage_6h,selected,0,0.50425825,0.11879523,0.50588016,held_out_city,Oslo
+gas_outage_6h,sensitivity,0.05,0.50425825,0.11879523,0.50588016,held_out_city,Oslo
+gas_outage_6h,sensitivity,0.1,0.50425825,0.11879523,0.50588016,held_out_city,Oslo
+gas_outage_6h,sensitivity,0.2,0.50425825,0.11879523,0.50588016,held_out_city,Oslo
+gas_outage_6h,sensitivity,0.4,0.50425825,0.11879523,0.50588016,held_out_city,Oslo
+gas_outage_6h,sensitivity,0.8,0.50425825,0.11879523,0.50588016,held_out_city,Oslo
+gas_outage_6h,ungated fallback,,0.50425825,0.11879523,0.50588016,held_out_city,Oslo
+device_outage_6h,sensitivity,-0.1,0.33535357,0.13418386,0.33018663,held_out_city,Oslo
+device_outage_6h,sensitivity,-0.05,0.33535357,0.13418386,0.33018663,held_out_city,Oslo
+device_outage_6h,selected,0,0.50124877,0.13702373,0.49658132,held_out_city,Oslo
+device_outage_6h,sensitivity,0.05,0.50124877,0.13702373,0.49658132,held_out_city,Oslo
+device_outage_6h,sensitivity,0.1,0.50124877,0.13702373,0.49658132,held_out_city,Oslo
+device_outage_6h,sensitivity,0.2,0.50124877,0.13702373,0.49658132,held_out_city,Oslo
+device_outage_6h,sensitivity,0.4,0.50124877,0.13702373,0.49658132,held_out_city,Oslo
+device_outage_6h,sensitivity,0.8,0.50124877,0.13702373,0.49658132,held_out_city,Oslo
+device_outage_6h,ungated fallback,,0.50124877,0.13702373,0.49658132,held_out_city,Oslo
+device_outage_24h,sensitivity,-0.1,0.088499387,0.084909356,0.091623941,held_out_city,Oslo
+device_outage_24h,sensitivity,-0.05,0.088499387,0.084909356,0.091623941,held_out_city,Oslo
+device_outage_24h,selected,0,0.13168512,0.099693468,0.1361487,held_out_city,Oslo
+device_outage_24h,sensitivity,0.05,0.13168512,0.099693468,0.1361487,held_out_city,Oslo
+device_outage_24h,sensitivity,0.1,0.13168512,0.099693468,0.1361487,held_out_city,Oslo
+device_outage_24h,sensitivity,0.2,0.13168512,0.099693468,0.1361487,held_out_city,Oslo
+device_outage_24h,sensitivity,0.4,0.13168512,0.099693468,0.1361487,held_out_city,Oslo
+device_outage_24h,sensitivity,0.8,0.13168512,0.099693468,0.1361487,held_out_city,Oslo
+device_outage_24h,ungated fallback,,0.13168512,0.099693468,0.1361487,held_out_city,Oslo
+co_offset_24h,sensitivity,-0.1,1,0.09762895,1,held_out_city,Oslo
+co_offset_24h,sensitivity,-0.05,1,0.09762895,1,held_out_city,Oslo
+co_offset_24h,selected,0,1,0.09762895,1,held_out_city,Oslo
+co_offset_24h,sensitivity,0.05,1,0.09762895,1,held_out_city,Oslo
+co_offset_24h,sensitivity,0.1,1,0.09762895,1,held_out_city,Oslo
+co_offset_24h,sensitivity,0.2,1,0.09762895,1,held_out_city,Oslo
+co_offset_24h,sensitivity,0.4,1,0.09762895,1,held_out_city,Oslo
+co_offset_24h,sensitivity,0.8,1,0.09762895,1,held_out_city,Oslo
+co_offset_24h,ungated fallback,,1,0.09762895,1,held_out_city,Oslo
+co_drift_24h,sensitivity,-0.1,1,0.11005878,1,held_out_city,Oslo
+co_drift_24h,sensitivity,-0.05,1,0.11005878,1,held_out_city,Oslo
+co_drift_24h,selected,0,1,0.11005878,1,held_out_city,Oslo
+co_drift_24h,sensitivity,0.05,1,0.11005878,1,held_out_city,Oslo
+co_drift_24h,sensitivity,0.1,1,0.11005878,1,held_out_city,Oslo
+co_drift_24h,sensitivity,0.2,1,0.11005878,1,held_out_city,Oslo
+co_drift_24h,sensitivity,0.4,1,0.11005878,1,held_out_city,Oslo
+co_drift_24h,sensitivity,0.8,1,0.11005878,1,held_out_city,Oslo
+co_drift_24h,ungated fallback,,1,0.11005878,1,held_out_city,Oslo
+observed_availability,sensitivity,-0.1,0.92773043,0.11598559,0.92504304,temporal,Zagreb
+observed_availability,sensitivity,-0.05,0.9354974,0.12307161,0.9345315,temporal,Zagreb
+observed_availability,selected,0,0.93562296,0.12065515,0.93468489,temporal,Zagreb
+observed_availability,sensitivity,0.05,0.93562296,0.119261,0.93468489,temporal,Zagreb
+observed_availability,sensitivity,0.1,0.93562296,0.119261,0.93468489,temporal,Zagreb
+observed_availability,sensitivity,0.2,0.93562296,0.119261,0.93468489,temporal,Zagreb
+observed_availability,sensitivity,0.4,0.93562296,0.119261,0.93468489,temporal,Zagreb
+observed_availability,sensitivity,0.8,0.93562296,0.119261,0.93468489,temporal,Zagreb
+observed_availability,ungated fallback,,0.93562296,0.119261,0.93468489,temporal,Zagreb
+observed_co_unavailable,sensitivity,-0.1,0.0010672359,0,0.001303781,temporal,Zagreb
+observed_co_unavailable,sensitivity,-0.05,0.0010672359,0,0.001303781,temporal,Zagreb
+observed_co_unavailable,selected,0,0.0019565991,0,0.0023902651,temporal,Zagreb
+observed_co_unavailable,sensitivity,0.05,0.0019565991,0,0.0023902651,temporal,Zagreb
+observed_co_unavailable,sensitivity,0.1,0.0019565991,0,0.0023902651,temporal,Zagreb
+observed_co_unavailable,sensitivity,0.2,0.0019565991,0,0.0023902651,temporal,Zagreb
+observed_co_unavailable,sensitivity,0.4,0.0019565991,0,0.0023902651,temporal,Zagreb
+observed_co_unavailable,sensitivity,0.8,0.0019565991,0,0.0023902651,temporal,Zagreb
+observed_co_unavailable,ungated fallback,,0.0019565991,0,0.0023902651,temporal,Zagreb
+co_dropout_1h,sensitivity,-0.1,1,0.19155745,1,temporal,Zagreb
+co_dropout_1h,sensitivity,-0.05,1,0.19286806,1,temporal,Zagreb
+co_dropout_1h,selected,0,1,0.19417868,1,temporal,Zagreb
+co_dropout_1h,sensitivity,0.05,1,0.19494321,1,temporal,Zagreb
+co_dropout_1h,sensitivity,0.1,1,0.19494321,1,temporal,Zagreb
+co_dropout_1h,sensitivity,0.2,1,0.19494321,1,temporal,Zagreb
+co_dropout_1h,sensitivity,0.4,1,0.19494321,1,temporal,Zagreb
+co_dropout_1h,sensitivity,0.8,1,0.19494321,1,temporal,Zagreb
+co_dropout_1h,ungated fallback,,1,0.19494321,1,temporal,Zagreb
+co_dropout_6h,sensitivity,-0.1,0.49917548,0.20850024,0.50066192,temporal,Zagreb
+co_dropout_6h,sensitivity,-0.05,0.99143313,0.21407727,0.99009878,temporal,Zagreb
+co_dropout_6h,selected,0,1,0.21370888,1,temporal,Zagreb
+co_dropout_6h,sensitivity,0.05,1,0.21570022,1,temporal,Zagreb
+co_dropout_6h,sensitivity,0.1,1,0.21570022,1,temporal,Zagreb
+co_dropout_6h,sensitivity,0.2,1,0.21570022,1,temporal,Zagreb
+co_dropout_6h,sensitivity,0.4,1,0.21570022,1,temporal,Zagreb
+co_dropout_6h,sensitivity,0.8,1,0.21570022,1,temporal,Zagreb
+co_dropout_6h,ungated fallback,,1,0.21570022,1,temporal,Zagreb
+co_dropout_24h,sensitivity,-0.1,0.12896521,0.22200298,0.12946959,temporal,Zagreb
+co_dropout_24h,sensitivity,-0.05,0.99159006,0.21561671,0.99368233,temporal,Zagreb
+co_dropout_24h,selected,0,1,0.21403257,1,temporal,Zagreb
+co_dropout_24h,sensitivity,0.05,1,0.21430805,1,temporal,Zagreb
+co_dropout_24h,sensitivity,0.1,1,0.21430805,1,temporal,Zagreb
+co_dropout_24h,sensitivity,0.2,1,0.21430805,1,temporal,Zagreb
+co_dropout_24h,sensitivity,0.4,1,0.21430805,1,temporal,Zagreb
+co_dropout_24h,sensitivity,0.8,1,0.21430805,1,temporal,Zagreb
+co_dropout_24h,ungated fallback,,1,0.21430805,1,temporal,Zagreb
+gas_outage_6h,sensitivity,-0.1,0.33450975,0.13547307,0.3299768,temporal,Zagreb
+gas_outage_6h,sensitivity,-0.05,0.33450975,0.13547307,0.3299768,temporal,Zagreb
+gas_outage_6h,selected,0,0.49946368,0.1454261,0.49525305,temporal,Zagreb
+gas_outage_6h,sensitivity,0.05,0.49946368,0.1454261,0.49525305,temporal,Zagreb
+gas_outage_6h,sensitivity,0.1,0.49946368,0.1454261,0.49525305,temporal,Zagreb
+gas_outage_6h,sensitivity,0.2,0.49946368,0.1454261,0.49525305,temporal,Zagreb
+gas_outage_6h,sensitivity,0.4,0.49946368,0.1454261,0.49525305,temporal,Zagreb
+gas_outage_6h,sensitivity,0.8,0.49946368,0.1454261,0.49525305,temporal,Zagreb
+gas_outage_6h,ungated fallback,,0.49946368,0.1454261,0.49525305,temporal,Zagreb
+device_outage_6h,sensitivity,-0.1,0.33145349,0.13680209,0.33446484,temporal,Zagreb
+device_outage_6h,sensitivity,-0.05,0.33145349,0.13680209,0.33446484,temporal,Zagreb
+device_outage_6h,selected,0,0.49941074,0.14497361,0.50218717,temporal,Zagreb
+device_outage_6h,sensitivity,0.05,0.49941074,0.14497361,0.50218717,temporal,Zagreb
+device_outage_6h,sensitivity,0.1,0.49941074,0.14497361,0.50218717,temporal,Zagreb
+device_outage_6h,sensitivity,0.2,0.49941074,0.14497361,0.50218717,temporal,Zagreb
+device_outage_6h,sensitivity,0.4,0.49941074,0.14497361,0.50218717,temporal,Zagreb
+device_outage_6h,sensitivity,0.8,0.49941074,0.14497361,0.50218717,temporal,Zagreb
+device_outage_6h,ungated fallback,,0.49941074,0.14497361,0.50218717,temporal,Zagreb
+device_outage_24h,sensitivity,-0.1,0.082024021,0.15772804,0.084201046,temporal,Zagreb
+device_outage_24h,sensitivity,-0.05,0.082024021,0.15772804,0.084201046,temporal,Zagreb
+device_outage_24h,selected,0,0.12389962,0.16815019,0.12650712,temporal,Zagreb
+device_outage_24h,sensitivity,0.05,0.12389962,0.16815019,0.12650712,temporal,Zagreb
+device_outage_24h,sensitivity,0.1,0.12389962,0.16815019,0.12650712,temporal,Zagreb
+device_outage_24h,sensitivity,0.2,0.12389962,0.16815019,0.12650712,temporal,Zagreb
+device_outage_24h,sensitivity,0.4,0.12389962,0.16815019,0.12650712,temporal,Zagreb
+device_outage_24h,sensitivity,0.8,0.12389962,0.16815019,0.12650712,temporal,Zagreb
+device_outage_24h,ungated fallback,,0.12389962,0.16815019,0.12650712,temporal,Zagreb
+co_offset_24h,sensitivity,-0.1,0.99172851,0.12726983,0.9898952,temporal,Zagreb
+co_offset_24h,sensitivity,-0.05,1,0.13395499,1,temporal,Zagreb
+co_offset_24h,selected,0,1,0.13131915,1,temporal,Zagreb
+co_offset_24h,sensitivity,0.05,1,0.13057378,1,temporal,Zagreb
+co_offset_24h,sensitivity,0.1,1,0.13057378,1,temporal,Zagreb
+co_offset_24h,sensitivity,0.2,1,0.13057378,1,temporal,Zagreb
+co_offset_24h,sensitivity,0.4,1,0.13057378,1,temporal,Zagreb
+co_offset_24h,sensitivity,0.8,1,0.13057378,1,temporal,Zagreb
+co_offset_24h,ungated fallback,,1,0.13057378,1,temporal,Zagreb
+co_drift_24h,sensitivity,-0.1,0.9912419,0.11847514,0.98930073,temporal,Zagreb
+co_drift_24h,sensitivity,-0.05,1,0.12583988,1,temporal,Zagreb
+co_drift_24h,selected,0,1,0.1235936,1,temporal,Zagreb
+co_drift_24h,sensitivity,0.05,1,0.12227226,1,temporal,Zagreb
+co_drift_24h,sensitivity,0.1,1,0.12227226,1,temporal,Zagreb
+co_drift_24h,sensitivity,0.2,1,0.12227226,1,temporal,Zagreb
+co_drift_24h,sensitivity,0.4,1,0.12227226,1,temporal,Zagreb
+co_drift_24h,sensitivity,0.8,1,0.12227226,1,temporal,Zagreb
+co_drift_24h,ungated fallback,,1,0.12227226,1,temporal,Zagreb
+observed_availability,sensitivity,-0.1,0.9354974,0.047518749,0.92472049,held_out_city,Zagreb
+observed_availability,sensitivity,-0.05,0.9354974,0.045706856,0.92472049,held_out_city,Zagreb
+observed_availability,selected,0,0.93562296,0.045700722,0.92472049,held_out_city,Zagreb
+observed_availability,sensitivity,0.05,0.93562296,0.045700722,0.92472049,held_out_city,Zagreb
+observed_availability,sensitivity,0.1,0.93562296,0.045700722,0.92472049,held_out_city,Zagreb
+observed_availability,sensitivity,0.2,0.93562296,0.045700722,0.92472049,held_out_city,Zagreb
+observed_availability,sensitivity,0.4,0.93562296,0.045700722,0.92472049,held_out_city,Zagreb
+observed_availability,sensitivity,0.8,0.93562296,0.045700722,0.92472049,held_out_city,Zagreb
+observed_availability,ungated fallback,,0.93562296,0.045700722,0.92472049,held_out_city,Zagreb
+observed_co_unavailable,sensitivity,-0.1,0.0010672359,0,0,held_out_city,Zagreb
+observed_co_unavailable,sensitivity,-0.05,0.0010672359,0,0,held_out_city,Zagreb
+observed_co_unavailable,selected,0,0.0019565991,0,0,held_out_city,Zagreb
+observed_co_unavailable,sensitivity,0.05,0.0019565991,0,0,held_out_city,Zagreb
+observed_co_unavailable,sensitivity,0.1,0.0019565991,0,0,held_out_city,Zagreb
+observed_co_unavailable,sensitivity,0.2,0.0019565991,0,0,held_out_city,Zagreb
+observed_co_unavailable,sensitivity,0.4,0.0019565991,0,0,held_out_city,Zagreb
+observed_co_unavailable,sensitivity,0.8,0.0019565991,0,0,held_out_city,Zagreb
+observed_co_unavailable,ungated fallback,,0.0019565991,0,0,held_out_city,Zagreb
+co_dropout_1h,sensitivity,-0.1,1,0.095019659,1,held_out_city,Zagreb
+co_dropout_1h,sensitivity,-0.05,1,0.095019659,1,held_out_city,Zagreb
+co_dropout_1h,selected,0,1,0.095019659,1,held_out_city,Zagreb
+co_dropout_1h,sensitivity,0.05,1,0.095019659,1,held_out_city,Zagreb
+co_dropout_1h,sensitivity,0.1,1,0.095019659,1,held_out_city,Zagreb
+co_dropout_1h,sensitivity,0.2,1,0.095019659,1,held_out_city,Zagreb
+co_dropout_1h,sensitivity,0.4,1,0.095019659,1,held_out_city,Zagreb
+co_dropout_1h,sensitivity,0.8,1,0.095019659,1,held_out_city,Zagreb
+co_dropout_1h,ungated fallback,,1,0.095019659,1,held_out_city,Zagreb
+co_dropout_6h,sensitivity,-0.1,1,0.11286542,1,held_out_city,Zagreb
+co_dropout_6h,sensitivity,-0.05,1,0.11286542,1,held_out_city,Zagreb
+co_dropout_6h,selected,0,1,0.11286542,1,held_out_city,Zagreb
+co_dropout_6h,sensitivity,0.05,1,0.11286542,1,held_out_city,Zagreb
+co_dropout_6h,sensitivity,0.1,1,0.11286542,1,held_out_city,Zagreb
+co_dropout_6h,sensitivity,0.2,1,0.11286542,1,held_out_city,Zagreb
+co_dropout_6h,sensitivity,0.4,1,0.11286542,1,held_out_city,Zagreb
+co_dropout_6h,sensitivity,0.8,1,0.11286542,1,held_out_city,Zagreb
+co_dropout_6h,ungated fallback,,1,0.11286542,1,held_out_city,Zagreb
+co_dropout_24h,sensitivity,-0.1,1,0.1081555,1,held_out_city,Zagreb
+co_dropout_24h,sensitivity,-0.05,1,0.1081555,1,held_out_city,Zagreb
+co_dropout_24h,selected,0,1,0.1081555,1,held_out_city,Zagreb
+co_dropout_24h,sensitivity,0.05,1,0.1081555,1,held_out_city,Zagreb
+co_dropout_24h,sensitivity,0.1,1,0.1081555,1,held_out_city,Zagreb
+co_dropout_24h,sensitivity,0.2,1,0.1081555,1,held_out_city,Zagreb
+co_dropout_24h,sensitivity,0.4,1,0.1081555,1,held_out_city,Zagreb
+co_dropout_24h,sensitivity,0.8,1,0.1081555,1,held_out_city,Zagreb
+co_dropout_24h,ungated fallback,,1,0.1081555,1,held_out_city,Zagreb
+gas_outage_6h,sensitivity,-0.1,0.33450975,0.058676827,0.33673143,held_out_city,Zagreb
+gas_outage_6h,sensitivity,-0.05,0.33450975,0.058676827,0.33673143,held_out_city,Zagreb
+gas_outage_6h,selected,0,0.49946368,0.063730129,0.505737,held_out_city,Zagreb
+gas_outage_6h,sensitivity,0.05,0.49946368,0.063730129,0.505737,held_out_city,Zagreb
+gas_outage_6h,sensitivity,0.1,0.49946368,0.063730129,0.505737,held_out_city,Zagreb
+gas_outage_6h,sensitivity,0.2,0.49946368,0.063730129,0.505737,held_out_city,Zagreb
+gas_outage_6h,sensitivity,0.4,0.49946368,0.063730129,0.505737,held_out_city,Zagreb
+gas_outage_6h,sensitivity,0.8,0.49946368,0.063730129,0.505737,held_out_city,Zagreb
+gas_outage_6h,ungated fallback,,0.49946368,0.063730129,0.505737,held_out_city,Zagreb
+device_outage_6h,sensitivity,-0.1,0.33145349,0.056843602,0.33091531,held_out_city,Zagreb
+device_outage_6h,sensitivity,-0.05,0.33145349,0.056843602,0.33091531,held_out_city,Zagreb
+device_outage_6h,selected,0,0.49941074,0.063626563,0.49136327,held_out_city,Zagreb
+device_outage_6h,sensitivity,0.05,0.49941074,0.063626563,0.49136327,held_out_city,Zagreb
+device_outage_6h,sensitivity,0.1,0.49941074,0.063626563,0.49136327,held_out_city,Zagreb
+device_outage_6h,sensitivity,0.2,0.49941074,0.063626563,0.49136327,held_out_city,Zagreb
+device_outage_6h,sensitivity,0.4,0.49941074,0.063626563,0.49136327,held_out_city,Zagreb
+device_outage_6h,sensitivity,0.8,0.49941074,0.063626563,0.49136327,held_out_city,Zagreb
+device_outage_6h,ungated fallback,,0.49941074,0.063626563,0.49136327,held_out_city,Zagreb
+device_outage_24h,sensitivity,-0.1,0.082024021,0.070176279,0.080690244,held_out_city,Zagreb
+device_outage_24h,sensitivity,-0.05,0.082024021,0.070176279,0.080690244,held_out_city,Zagreb
+device_outage_24h,selected,0,0.12389962,0.068554449,0.12176117,held_out_city,Zagreb
+device_outage_24h,sensitivity,0.05,0.12389962,0.068554449,0.12176117,held_out_city,Zagreb
+device_outage_24h,sensitivity,0.1,0.12389962,0.068554449,0.12176117,held_out_city,Zagreb
+device_outage_24h,sensitivity,0.2,0.12389962,0.068554449,0.12176117,held_out_city,Zagreb
+device_outage_24h,sensitivity,0.4,0.12389962,0.068554449,0.12176117,held_out_city,Zagreb
+device_outage_24h,sensitivity,0.8,0.12389962,0.068554449,0.12176117,held_out_city,Zagreb
+device_outage_24h,ungated fallback,,0.12389962,0.068554449,0.12176117,held_out_city,Zagreb
+co_offset_24h,sensitivity,-0.1,1,0.051391023,1,held_out_city,Zagreb
+co_offset_24h,sensitivity,-0.05,1,0.050021745,1,held_out_city,Zagreb
+co_offset_24h,selected,0,1,0.050021745,1,held_out_city,Zagreb
+co_offset_24h,sensitivity,0.05,1,0.050021745,1,held_out_city,Zagreb
+co_offset_24h,sensitivity,0.1,1,0.050021745,1,held_out_city,Zagreb
+co_offset_24h,sensitivity,0.2,1,0.050021745,1,held_out_city,Zagreb
+co_offset_24h,sensitivity,0.4,1,0.050021745,1,held_out_city,Zagreb
+co_offset_24h,sensitivity,0.8,1,0.050021745,1,held_out_city,Zagreb
+co_offset_24h,ungated fallback,,1,0.050021745,1,held_out_city,Zagreb
+co_drift_24h,sensitivity,-0.1,1,0.049463819,1,held_out_city,Zagreb
+co_drift_24h,sensitivity,-0.05,1,0.047664336,1,held_out_city,Zagreb
+co_drift_24h,selected,0,1,0.047664336,1,held_out_city,Zagreb
+co_drift_24h,sensitivity,0.05,1,0.047664336,1,held_out_city,Zagreb
+co_drift_24h,sensitivity,0.1,1,0.047664336,1,held_out_city,Zagreb
+co_drift_24h,sensitivity,0.2,1,0.047664336,1,held_out_city,Zagreb
+co_drift_24h,sensitivity,0.4,1,0.047664336,1,held_out_city,Zagreb
+co_drift_24h,sensitivity,0.8,1,0.047664336,1,held_out_city,Zagreb
+co_drift_24h,ungated fallback,,1,0.047664336,1,held_out_city,Zagreb
